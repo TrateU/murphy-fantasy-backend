@@ -24,10 +24,12 @@ def getStats(year):
         divB = ''
         for team in data['teamStats']:
             if teamA == team['Name']:
-                divA = team['Division']
+                if 'Division' in team:
+                    divA = team['Division']
                 continue
             if teamB == team['Name']:
-                divB = team['Division']
+                if 'Division' in team:
+                    divB = team['Division']
                 continue
         if divA == divB:
             return 'Y'
@@ -114,9 +116,9 @@ def getStats(year):
         if team['DivWins'] + team['DivLosses'] > 0:
             team['wDivPercentage'] = team['DivWins'] / (team['DivWins'] + team['DivLosses'])
 
-    #with open('test.json', 'w') as f:
-    #        json.dump(stats,f)
+    with open('test.json', 'w') as f:
+            json.dump(stats,f)
     
     return stats
 
-#getStats(2025)
+getStats(2026)

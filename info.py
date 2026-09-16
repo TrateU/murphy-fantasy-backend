@@ -20,7 +20,7 @@ custom_data = [
     {"member_id": "{2C2C9FFD-CDA3-4381-AC9F-FDCDA3A381C7}", "name": "John", '2021div':'JFC', '2022div':'MFC', '2023div': 'MFC', '2024div': 'MFC', '2025div': 'JFC', '2026div': 'JFC'},
     {"member_id": "{36C370D4-D94B-4B1C-8C3C-ABB2A5A95DE7}", "name": "Brian Sr", '2021div':'MFC', '2022div':'JFC', '2023div': 'JFC', '2024div': 'JFC', '2025div': 'JFC', '2026div': 'MFC'},
     {"member_id": "{75AEC037-FEBA-4282-B8FD-8968D37AB06B}", "name": "Jackson", '2025div': 'JFC'},
-    {"member_id": "{F98A212C-11B8-4354-8A21-2C11B8E35492}", "name": "Cohen", '2025div': 'JFC'},
+    {"member_id": "{F98A212C-11B8-4354-8A21-2C11B8E35492}", "name": "Cohen", '2025div': 'JFC', '2026div': 'JFC'},
     {"member_id": "{9EABDE4A-6764-40A2-ABDE-4A676450A221}", "name": "Patrick", '2026div': 'JFC'},
     {"member_id": "{C051FCB7-075A-4FC6-8F62-E802758E1F92}", "name": "Jack Jr", '2026div': 'JFC'},
     {"member_id": "{6159E9BE-3D3C-4237-A788-BEDB7AB31128}", "name": "Tyler", '2026div': 'JFC'}
