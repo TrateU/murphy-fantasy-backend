@@ -18,7 +18,7 @@ def get_scores(year):
 
 @api.route('/matchups/<year>/<week>')
 def get_matchups(year,week):
-    return getMatchup.getDetailedMatchup(year,int(week))
+    return getMatchup.getDetailedMatchup(int(year),int(week))
 
 @api.route('/stats/<year>')
 def get_teamstats(year):
