@@ -1,1 +1,2984 @@
-{"teams": [{"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 129.76897215, "Team": "I Did It Illegally", "ownerId": "{88D64FB7-44C6-4DB5-AFBF-D3136E76744E}", "roster": [{"points": 0, "projPoints": 24.10545788, "status": "STATUS_SCHEDULED", "proTeamId": 8, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DET", "startTime": "Thu - 8:15", "name": "Jahmyr Gibbs", "position": "RB"}, {"points": 0, "projPoints": 12.85451947, "status": "STATUS_SCHEDULED", "proTeamId": 22, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "ARI", "startTime": "Sun - 4:25", "name": "Jeremiyah Love", "position": "RB"}, {"points": 0, "projPoints": 14.40730529, "status": "STATUS_SCHEDULED", "proTeamId": 13, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LV", "startTime": "Sun - 4:05", "name": "Brock Bowers", "position": "TE"}, {"points": 0, "projPoints": 13.72931793, "status": "STATUS_SCHEDULED", "proTeamId": 29, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CAR", "startTime": "Sun - 1:00", "name": "Tetairoa McMillan", "position": "WR"}, {"points": 0, "projPoints": 25.01772177, "status": "STATUS_SCHEDULED", "proTeamId": 33, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BAL", "startTime": "Sun - 1:00", "name": "Lamar Jackson", "position": "QB"}, {"points": 0, "projPoints": 12.47179398, "status": "STATUS_SCHEDULED", "proTeamId": 2, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BUF", "startTime": "Thu - 8:15", "name": "DJ Moore", "position": "WR"}, {"points": 0, "projPoints": 11.39802903, "status": "STATUS_SCHEDULED", "proTeamId": 10, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "TEN", "startTime": "Sun - 1:00", "name": "Carnell Tate", "position": "Bench"}, {"points": 0, "projPoints": 11.18291347, "status": "STATUS_SCHEDULED", "proTeamId": 23, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PIT", "startTime": "Sun - 1:00", "name": "DK Metcalf", "position": "FLEX"}, {"points": 0, "projPoints": 0.0, "status": "STATUS_SCHEDULED", "proTeamId": 9, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "GB", "startTime": "Sun - 1:00", "name": "Josh Jacobs", "position": "Bench"}, {"points": 0, "projPoints": 9.70970589, "status": "STATUS_SCHEDULED", "proTeamId": 30, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "JAX", "startTime": "Sun - 4:05", "name": "Brian Thomas Jr.", "position": "Bench"}, {"points": 0, "projPoints": 9.872267, "status": "STATUS_SCHEDULED", "proTeamId": 3, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CHI", "startTime": "Sun - 1:00", "name": "Kyle Monangai", "position": "Bench"}, {"points": 0, "projPoints": 9.4104527, "status": "STATUS_SCHEDULED", "proTeamId": 26, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SEA", "startTime": "Sun - 4:25", "name": "Jason Myers", "position": "K"}, {"points": 0, "projPoints": 9.63883075, "status": "STATUS_SCHEDULED", "proTeamId": 6, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DAL", "startTime": "Sun - 4:25", "name": "Jake Ferguson", "position": "Bench"}, {"points": 0, "projPoints": 6.58948966, "status": "STATUS_SCHEDULED", "proTeamId": 25, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SF", "startTime": "Sun - 4:25", "name": "49ers D/ST", "position": "D/ST"}], "Name": "Sean"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 124.30453982, "Team": "Three Time Champs", "ownerId": "{FAFD64E5-BFD6-4DFD-BAC5-6F92DB1E33D6}", "roster": [{"points": 0, "projPoints": 20.35046076, "status": "STATUS_SCHEDULED", "proTeamId": 8, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DET", "startTime": "Thu - 8:15", "name": "Amon-Ra St. Brown", "position": "WR"}, {"points": 0, "projPoints": 17.67549052, "status": "STATUS_SCHEDULED", "proTeamId": 21, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PHI", "startTime": "Sun - 1:00", "name": "Saquon Barkley", "position": "RB"}, {"points": 0, "projPoints": 14.15741313, "status": "STATUS_SCHEDULED", "proTeamId": 14, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAR", "startTime": "Mon - 8:15", "name": "Kyren Williams", "position": "RB"}, {"points": 0, "projPoints": 13.78151781, "status": "STATUS_SCHEDULED", "proTeamId": 27, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "TB", "startTime": "Sun - 1:00", "name": "Emeka Egbuka", "position": "WR"}, {"points": 0, "projPoints": 12.7717011, "status": "STATUS_SCHEDULED", "proTeamId": 19, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NYG", "startTime": "Mon - 8:15", "name": "Cam Skattebo", "position": "FLEX"}, {"points": 0, "projPoints": 22.32328936, "status": "STATUS_SCHEDULED", "proTeamId": 28, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "WSH", "startTime": "Sun - 4:25", "name": "Jayden Daniels", "position": "Bench"}, {"points": 0, "projPoints": 11.92124135, "status": "STATUS_SCHEDULED", "proTeamId": 7, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DEN", "startTime": "Sun - 4:05", "name": "Courtland Sutton", "position": "Bench"}, {"points": 0, "projPoints": 11.63197653, "status": "STATUS_SCHEDULED", "proTeamId": 19, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NYG", "startTime": "Mon - 8:15", "name": "Isaiah Likely", "position": "TE"}, {"points": 0, "projPoints": 18.41057995, "status": "STATUS_SCHEDULED", "proTeamId": 30, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "JAX", "startTime": "Sun - 4:05", "name": "Trevor Lawrence", "position": "QB"}, {"points": 0, "projPoints": 11.58840088, "status": "STATUS_SCHEDULED", "proTeamId": 7, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DEN", "startTime": "Sun - 4:05", "name": "J.K. Dobbins", "position": "Bench"}, {"points": 0, "projPoints": 8.06889622, "status": "STATUS_SCHEDULED", "proTeamId": 20, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NYJ", "startTime": "Sun - 1:00", "name": "Kenyon Sadiq", "position": "Bench"}, {"points": 0, "projPoints": 9.55695254, "status": "STATUS_SCHEDULED", "proTeamId": 5, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CLE", "startTime": "Sun - 1:00", "name": "KC Concepcion", "position": "Bench"}, {"points": 0, "projPoints": 6.75087722, "status": "STATUS_SCHEDULED", "proTeamId": 33, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BAL", "startTime": "Sun - 1:00", "name": "Ravens D/ST", "position": "D/ST"}, {"points": 0, "projPoints": 8.7745228, "status": "STATUS_SCHEDULED", "proTeamId": 27, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "TB", "startTime": "Sun - 1:00", "name": "Chase McLaughlin", "position": "K"}], "Name": "Scott"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 130.34928579, "Team": "BG Philly Fanatics", "ownerId": "{C3FA1FC7-613C-4FE7-A05C-02608D26ACA4}", "roster": [{"points": 0, "projPoints": 21.21268207, "status": "STATUS_SCHEDULED", "proTeamId": 14, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAR", "startTime": "Mon - 8:15", "name": "Puka Nacua", "position": "WR"}, {"points": 0, "projPoints": 17.62007627, "status": "STATUS_SCHEDULED", "proTeamId": 13, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LV", "startTime": "Sun - 4:05", "name": "Ashton Jeanty", "position": "RB"}, {"points": 0, "projPoints": 16.67020225, "status": "STATUS_SCHEDULED", "proTeamId": 6, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DAL", "startTime": "Sun - 4:25", "name": "Javonte Williams", "position": "FLEX"}, {"points": 0, "projPoints": 13.99714533, "status": "STATUS_SCHEDULED", "proTeamId": 21, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PHI", "startTime": "Sun - 1:00", "name": "DeVonta Smith", "position": "WR"}, {"points": 0, "projPoints": 13.42322918, "status": "STATUS_SCHEDULED", "proTeamId": 3, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CHI", "startTime": "Sun - 1:00", "name": "D'Andre Swift", "position": "RB"}, {"points": 0, "projPoints": 13.25080243, "status": "STATUS_SCHEDULED", "proTeamId": 26, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SEA", "startTime": "Sun - 4:25", "name": "Jadarian Price", "position": "Bench"}, {"points": 0, "projPoints": 10.10349049, "status": "STATUS_SCHEDULED", "proTeamId": 5, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CLE", "startTime": "Sun - 1:00", "name": "Harold Fannin Jr.", "position": "TE"}, {"points": 0, "projPoints": 23.20429481, "status": "STATUS_SCHEDULED", "proTeamId": 24, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAC", "startTime": "Sun - 4:05", "name": "Justin Herbert", "position": "QB"}, {"points": 0, "projPoints": 9.90913643, "status": "STATUS_SCHEDULED", "proTeamId": 22, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "ARI", "startTime": "Sun - 4:25", "name": "Michael Wilson", "position": "Bench"}, {"points": 0, "projPoints": 22.59359122, "status": "STATUS_SCHEDULED", "proTeamId": 14, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAR", "startTime": "Mon - 8:15", "name": "Matthew Stafford", "position": "Bench"}, {"points": 0, "projPoints": 9.84023866, "status": "STATUS_SCHEDULED", "proTeamId": 34, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "HOU", "startTime": "Sun - 1:00", "name": "Ka'imi Fairbairn", "position": "K"}, {"points": 0, "projPoints": 12.0347137, "status": "STATUS_SCHEDULED", "proTeamId": 29, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CAR", "startTime": "Sun - 1:00", "name": "Jalen Coker", "position": "Bench"}, {"points": 0, "projPoints": 9.82002309, "status": "STATUS_SCHEDULED", "proTeamId": 2, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BUF", "startTime": "Thu - 8:15", "name": "Dalton Kincaid", "position": "Bench"}, {"points": 0, "projPoints": 4.27792673, "status": "STATUS_SCHEDULED", "proTeamId": 30, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "JAX", "startTime": "Sun - 4:05", "name": "Jaguars D/ST", "position": "D/ST"}], "Name": "Brian G"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 120.45693084000001, "Team": "Santa Coming to Trophy", "ownerId": "{EA136F56-F17F-4118-936F-56F17F4118A1}", "roster": [{"points": 0, "projPoints": 18.30819947, "status": "STATUS_SCHEDULED", "proTeamId": 16, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "MIN", "startTime": "Sun - 1:00", "name": "Justin Jefferson", "position": "WR"}, {"points": 0, "projPoints": 17.07303456, "status": "STATUS_SCHEDULED", "proTeamId": 33, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BAL", "startTime": "Sun - 1:00", "name": "Derrick Henry", "position": "RB"}, {"points": 0, "projPoints": 21.7146918, "status": "STATUS_SCHEDULED", "proTeamId": 12, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "KC", "startTime": "Sun - 8:20", "name": "Patrick Mahomes", "position": "QB"}, {"points": 0, "projPoints": 10.48776526, "status": "STATUS_SCHEDULED", "proTeamId": 25, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SF", "startTime": "Sun - 4:25", "name": "George Kittle", "position": "TE"}, {"points": 0, "projPoints": 12.29450609, "status": "STATUS_SCHEDULED", "proTeamId": 4, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CIN", "startTime": "Sun - 1:00", "name": "Tee Higgins", "position": "WR"}, {"points": 0, "projPoints": 12.10708485, "status": "STATUS_SCHEDULED", "proTeamId": 7, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DEN", "startTime": "Sun - 4:05", "name": "Jaylen Waddle", "position": "FLEX"}, {"points": 0, "projPoints": 11.39069372, "status": "STATUS_SCHEDULED", "proTeamId": 23, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PIT", "startTime": "Sun - 1:00", "name": "Jaylen Warren", "position": "RB"}, {"points": 0, "projPoints": 9.26371517, "status": "STATUS_SCHEDULED", "proTeamId": 22, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "ARI", "startTime": "Sun - 4:25", "name": "Marvin Harrison Jr.", "position": "Bench"}, {"points": 0, "projPoints": 11.55832851, "status": "STATUS_SCHEDULED", "proTeamId": 16, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "MIN", "startTime": "Sun - 1:00", "name": "Aaron Jones Sr.", "position": "Bench"}, {"points": 0, "projPoints": 9.09316031, "status": "STATUS_SCHEDULED", "proTeamId": 14, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAR", "startTime": "Mon - 8:15", "name": "Blake Corum", "position": "Bench"}, {"points": 0, "projPoints": 9.0637093, "status": "STATUS_SCHEDULED", "proTeamId": 12, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "KC", "startTime": "Sun - 8:20", "name": "Harrison Butker", "position": "K"}, {"points": 0, "projPoints": 9.95598731, "status": "STATUS_SCHEDULED", "proTeamId": 24, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAC", "startTime": "Sun - 4:05", "name": "Quentin Johnston", "position": "Bench"}, {"points": 0, "projPoints": 10.07733203, "status": "STATUS_SCHEDULED", "proTeamId": 16, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "MIN", "startTime": "Sun - 1:00", "name": "T.J. Hockenson", "position": "Bench"}, {"points": 0, "projPoints": 8.01724579, "status": "STATUS_SCHEDULED", "proTeamId": 27, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "TB", "startTime": "Sun - 1:00", "name": "Buccaneers D/ST", "position": "D/ST"}], "Name": "Michael"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 133.42203283, "Team": "Fantasy Outlaw", "ownerId": "{AD0C8351-96CF-4C5D-9E9B-0004BA3FD667}", "roster": [{"points": 0, "projPoints": 22.24366367, "status": "STATUS_SCHEDULED", "proTeamId": 1, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "ATL", "startTime": "Sun - 1:00", "name": "Bijan Robinson", "position": "RB"}, {"points": 0, "projPoints": 17.84476723, "status": "STATUS_SCHEDULED", "proTeamId": 12, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "KC", "startTime": "Sun - 8:20", "name": "Kenneth Walker III", "position": "RB"}, {"points": 0, "projPoints": 15.49592942, "status": "STATUS_SCHEDULED", "proTeamId": 1, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "ATL", "startTime": "Sun - 1:00", "name": "Drake London", "position": "WR"}, {"points": 0, "projPoints": 15.19689667, "status": "STATUS_SCHEDULED", "proTeamId": 33, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BAL", "startTime": "Sun - 1:00", "name": "Zay Flowers", "position": "WR"}, {"points": 0, "projPoints": 14.4696465, "status": "STATUS_SCHEDULED", "proTeamId": 24, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAC", "startTime": "Sun - 4:05", "name": "Ladd McConkey", "position": "FLEX"}, {"points": 0, "projPoints": 19.87779682, "status": "STATUS_SCHEDULED", "proTeamId": 4, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CIN", "startTime": "Sun - 1:00", "name": "Joe Burrow", "position": "QB"}, {"points": 0, "projPoints": 11.22887897, "status": "STATUS_SCHEDULED", "proTeamId": 8, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DET", "startTime": "Thu - 8:15", "name": "Sam LaPorta", "position": "TE"}, {"points": 0, "projPoints": 11.12968947, "status": "STATUS_SCHEDULED", "proTeamId": 10, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "TEN", "startTime": "Sun - 1:00", "name": "Tony Pollard", "position": "Bench"}, {"points": 0, "projPoints": 10.0842561, "status": "STATUS_SCHEDULED", "proTeamId": 23, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PIT", "startTime": "Sun - 1:00", "name": "Rico Dowdle", "position": "Bench"}, {"points": 0, "projPoints": 9.99924742, "status": "STATUS_SCHEDULED", "proTeamId": 27, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "TB", "startTime": "Sun - 1:00", "name": "Chris Godwin Jr.", "position": "Bench"}, {"points": 0, "projPoints": 10.00789604, "status": "STATUS_SCHEDULED", "proTeamId": 7, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DEN", "startTime": "Sun - 4:05", "name": "RJ Harvey", "position": "Bench"}, {"points": 0, "projPoints": 9.84094238, "status": "STATUS_SCHEDULED", "proTeamId": 24, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAC", "startTime": "Sun - 4:05", "name": "Cameron Dicker", "position": "K"}, {"points": 0, "projPoints": 10.8378317, "status": "STATUS_SCHEDULED", "proTeamId": 21, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PHI", "startTime": "Sun - 1:00", "name": "Dallas Goedert", "position": "Bench"}, {"points": 0, "projPoints": 7.22351117, "status": "STATUS_SCHEDULED", "proTeamId": 12, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "KC", "startTime": "Sun - 8:20", "name": "Chiefs D/ST", "position": "D/ST"}], "Name": "Dan"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 124.00220029, "Team": "Lowe Expectations", "ownerId": "{0C3DEE60-4AB3-454A-9925-78D9E65D1A1D}", "roster": [{"points": 0, "projPoints": 18.96345632, "status": "STATUS_SCHEDULED", "proTeamId": 4, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CIN", "startTime": "Sun - 1:00", "name": "Ja'Marr Chase", "position": "WR"}, {"points": 0, "projPoints": 0.0, "status": "STATUS_SCHEDULED", "proTeamId": 17, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NE", "startTime": "Sun - 1:00", "name": "A.J. Brown", "position": "Bench"}, {"points": 0, "projPoints": 14.39937316, "status": "STATUS_SCHEDULED", "proTeamId": 22, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "ARI", "startTime": "Sun - 4:25", "name": "Trey McBride", "position": "TE"}, {"points": 0, "projPoints": 12.24543498, "status": "STATUS_SCHEDULED", "proTeamId": 18, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NO", "startTime": "Sun - 1:00", "name": "Travis Etienne Jr.", "position": "RB"}, {"points": 0, "projPoints": 13.65552744, "status": "STATUS_SCHEDULED", "proTeamId": 14, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAR", "startTime": "Mon - 8:15", "name": "Davante Adams", "position": "WR"}, {"points": 0, "projPoints": 14.02801538, "status": "STATUS_SCHEDULED", "proTeamId": 34, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "HOU", "startTime": "Sun - 1:00", "name": "David Montgomery", "position": "RB"}, {"points": 0, "projPoints": 22.81437267, "status": "STATUS_SCHEDULED", "proTeamId": 21, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PHI", "startTime": "Sun - 1:00", "name": "Jalen Hurts", "position": "QB"}, {"points": 0, "projPoints": 12.94906226, "status": "STATUS_SCHEDULED", "proTeamId": 17, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NE", "startTime": "Sun - 1:00", "name": "Rhamondre Stevenson", "position": "FLEX"}, {"points": 0, "projPoints": 11.53277341, "status": "STATUS_SCHEDULED", "proTeamId": 23, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PIT", "startTime": "Sun - 1:00", "name": "Michael Pittman Jr.", "position": "Bench"}, {"points": 0, "projPoints": 10.4500354, "status": "STATUS_SCHEDULED", "proTeamId": 28, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "WSH", "startTime": "Sun - 4:25", "name": "Stefon Diggs", "position": "Bench"}, {"points": 0, "projPoints": 10.59233124, "status": "STATUS_SCHEDULED", "proTeamId": 9, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "GB", "startTime": "Sun - 1:00", "name": "Tucker Kraft", "position": "Bench"}, {"points": 0, "projPoints": 9.42655019, "status": "STATUS_SCHEDULED", "proTeamId": 11, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "IND", "startTime": "Sun - 8:20", "name": "Josh Downs", "position": "Bench"}, {"points": 0, "projPoints": 6.41088429, "status": "STATUS_SCHEDULED", "proTeamId": 7, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DEN", "startTime": "Sun - 4:05", "name": "Broncos D/ST", "position": "D/ST"}, {"points": 0, "projPoints": 8.53607379, "status": "STATUS_SCHEDULED", "proTeamId": 8, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DET", "startTime": "Thu - 8:15", "name": "Jake Bates", "position": "K"}], "Name": "Brady"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 130.16199036, "Team": "Underwood Champion Club", "ownerId": "{6D56A84B-3DC8-4CB2-AA10-427DE47CF022}", "roster": [{"points": 0, "projPoints": 21.39896015, "status": "STATUS_SCHEDULED", "proTeamId": 25, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SF", "startTime": "Sun - 4:25", "name": "Christian McCaffrey", "position": "RB"}, {"points": 0, "projPoints": 15.41101728, "status": "STATUS_SCHEDULED", "proTeamId": 4, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CIN", "startTime": "Sun - 1:00", "name": "Chase Brown", "position": "RB"}, {"points": 0, "projPoints": 15.07287987, "status": "STATUS_SCHEDULED", "proTeamId": 12, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "KC", "startTime": "Sun - 8:20", "name": "Rashee Rice", "position": "WR"}, {"points": 0, "projPoints": 15.73464576, "status": "STATUS_SCHEDULED", "proTeamId": 20, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NYJ", "startTime": "Sun - 1:00", "name": "Breece Hall", "position": "FLEX"}, {"points": 0, "projPoints": 11.42369905, "status": "STATUS_SCHEDULED", "proTeamId": 3, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CHI", "startTime": "Sun - 1:00", "name": "Colston Loveland", "position": "TE"}, {"points": 0, "projPoints": 12.27530359, "status": "STATUS_SCHEDULED", "proTeamId": 3, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CHI", "startTime": "Sun - 1:00", "name": "Rome Odunze", "position": "Bench"}, {"points": 0, "projPoints": 12.30898112, "status": "STATUS_SCHEDULED", "proTeamId": 8, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DET", "startTime": "Thu - 8:15", "name": "Jameson Williams", "position": "WR"}, {"points": 0, "projPoints": 12.15243702, "status": "STATUS_SCHEDULED", "proTeamId": 30, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "JAX", "startTime": "Sun - 4:05", "name": "Parker Washington", "position": "Bench"}, {"points": 0, "projPoints": 12.47677074, "status": "STATUS_SCHEDULED", "proTeamId": 9, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "GB", "startTime": "Sun - 1:00", "name": "Christian Watson", "position": "Bench"}, {"points": 0, "projPoints": 8.46570333, "status": "STATUS_SCHEDULED", "proTeamId": 29, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CAR", "startTime": "Sun - 1:00", "name": "Jonathon Brooks", "position": "Bench"}, {"points": 0, "projPoints": 24.93251645, "status": "STATUS_SCHEDULED", "proTeamId": 25, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SF", "startTime": "Sun - 4:25", "name": "Brock Purdy", "position": "QB"}, {"points": 0, "projPoints": 9.40778061, "status": "STATUS_SCHEDULED", "proTeamId": 14, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAR", "startTime": "Mon - 8:15", "name": "Harrison Mevis", "position": "K"}, {"points": 0, "projPoints": 4.47151007, "status": "STATUS_SCHEDULED", "proTeamId": 5, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CLE", "startTime": "Sun - 1:00", "name": "Browns D/ST", "position": "D/ST"}, {"points": 0, "projPoints": 10.18363019, "status": "STATUS_SCHEDULED", "proTeamId": 28, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "WSH", "startTime": "Sun - 4:25", "name": "Jacory Croskey-Merritt", "position": "Bench"}], "Name": "Peyton"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 131.81925869000003, "Team": "The BumperKarls", "ownerId": "{E126E0E8-A4B6-470C-ACBB-4FFB80D3D383}", "roster": [{"points": 0, "projPoints": 18.4576599, "status": "STATUS_SCHEDULED", "proTeamId": 26, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SEA", "startTime": "Sun - 4:25", "name": "Jaxon Smith-Njigba", "position": "WR"}, {"points": 0, "projPoints": 17.14478972, "status": "STATUS_SCHEDULED", "proTeamId": 15, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "MIA", "startTime": "Sun - 4:25", "name": "De'Von Achane", "position": "RB"}, {"points": 0, "projPoints": 25.9310435, "status": "STATUS_SCHEDULED", "proTeamId": 2, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BUF", "startTime": "Thu - 8:15", "name": "Josh Allen", "position": "QB"}, {"points": 0, "projPoints": 14.85979068, "status": "STATUS_SCHEDULED", "proTeamId": 19, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NYG", "startTime": "Mon - 8:15", "name": "Malik Nabers", "position": "WR"}, {"points": 0, "projPoints": 14.9115869, "status": "STATUS_SCHEDULED", "proTeamId": 27, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "TB", "startTime": "Sun - 1:00", "name": "Bucky Irving", "position": "RB"}, {"points": 0, "projPoints": 12.643141, "status": "STATUS_SCHEDULED", "proTeamId": 28, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "WSH", "startTime": "Sun - 4:25", "name": "Terry McLaurin", "position": "Bench"}, {"points": 0, "projPoints": 12.44965297, "status": "STATUS_SCHEDULED", "proTeamId": 3, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CHI", "startTime": "Sun - 1:00", "name": "Luther Burden III", "position": "Bench"}, {"points": 0, "projPoints": 10.57357095, "status": "STATUS_SCHEDULED", "proTeamId": 12, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "KC", "startTime": "Sun - 8:20", "name": "Travis Kelce", "position": "Bench"}, {"points": 0, "projPoints": 11.1597947, "status": "STATUS_SCHEDULED", "proTeamId": 9, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "GB", "startTime": "Sun - 1:00", "name": "MarShawn Lloyd", "position": "Bench"}, {"points": 0, "projPoints": 14.49762501, "status": "STATUS_SCHEDULED", "proTeamId": 29, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CAR", "startTime": "Sun - 1:00", "name": "Chuba Hubbard", "position": "FLEX"}, {"points": 0, "projPoints": 7.62298181, "status": "STATUS_SCHEDULED", "proTeamId": 26, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SEA", "startTime": "Sun - 4:25", "name": "Seahawks D/ST", "position": "D/ST"}, {"points": 0, "projPoints": 8.16443879, "status": "STATUS_SCHEDULED", "proTeamId": 30, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "JAX", "startTime": "Sun - 4:05", "name": "Cam Little", "position": "K"}, {"points": 0, "projPoints": 10.22934238, "status": "STATUS_SCHEDULED", "proTeamId": 33, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BAL", "startTime": "Sun - 1:00", "name": "Mark Andrews", "position": "TE"}, {"points": 0, "projPoints": 12.0056203, "status": "STATUS_SCHEDULED", "proTeamId": 25, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SF", "startTime": "Sun - 4:25", "name": "Deebo Samuel Sr.", "position": "Bench"}], "Name": "Kyle"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 129.48459684, "Team": "Omarion hamption n them", "ownerId": "{4AAD9058-FC75-407D-901F-5F00BE21E7CB}", "roster": [{"points": 0, "projPoints": 18.27469808, "status": "STATUS_SCHEDULED", "proTeamId": 11, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "IND", "startTime": "Sun - 8:20", "name": "Jonathan Taylor", "position": "RB"}, {"points": 0, "projPoints": 15.88387339, "status": "STATUS_SCHEDULED", "proTeamId": 24, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAC", "startTime": "Sun - 4:05", "name": "Omarion Hampton", "position": "RB"}, {"points": 0, "projPoints": 16.21212244, "status": "STATUS_SCHEDULED", "proTeamId": 34, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "HOU", "startTime": "Sun - 1:00", "name": "Nico Collins", "position": "WR"}, {"points": 0, "projPoints": 15.79732949, "status": "STATUS_SCHEDULED", "proTeamId": 20, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NYJ", "startTime": "Sun - 1:00", "name": "Garrett Wilson", "position": "WR"}, {"points": 0, "projPoints": 11.99346832, "status": "STATUS_SCHEDULED", "proTeamId": 5, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CLE", "startTime": "Sun - 1:00", "name": "Quinshon Judkins", "position": "FLEX"}, {"points": 0, "projPoints": 21.16314335, "status": "STATUS_SCHEDULED", "proTeamId": 17, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NE", "startTime": "Sun - 1:00", "name": "Drake Maye", "position": "Bench"}, {"points": 0, "projPoints": 11.24533249, "status": "STATUS_SCHEDULED", "proTeamId": 1, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "ATL", "startTime": "Sun - 1:00", "name": "Kyle Pitts Sr.", "position": "TE"}, {"points": 0, "projPoints": 12.96455601, "status": "STATUS_SCHEDULED", "proTeamId": 25, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SF", "startTime": "Sun - 4:25", "name": "Mike Evans", "position": "Bench"}, {"points": 0, "projPoints": 9.25679991, "status": "STATUS_SCHEDULED", "proTeamId": 27, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "TB", "startTime": "Sun - 1:00", "name": "Kenny Gainwell", "position": "Bench"}, {"points": 0, "projPoints": 9.48606726, "status": "STATUS_SCHEDULED", "proTeamId": 10, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "TEN", "startTime": "Sun - 1:00", "name": "Wan'Dale Robinson", "position": "Bench"}, {"points": 0, "projPoints": 22.9584483, "status": "STATUS_SCHEDULED", "proTeamId": 3, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CHI", "startTime": "Sun - 1:00", "name": "Caleb Williams", "position": "QB"}, {"points": 0, "projPoints": 10.83199557, "status": "STATUS_SCHEDULED", "proTeamId": 9, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "GB", "startTime": "Sun - 1:00", "name": "Matthew Golden", "position": "Bench"}, {"points": 0, "projPoints": 9.91750268, "status": "STATUS_SCHEDULED", "proTeamId": 25, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SF", "startTime": "Sun - 4:25", "name": "Eddy Pineiro", "position": "K"}, {"points": 0, "projPoints": 7.20182165, "status": "STATUS_SCHEDULED", "proTeamId": 21, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PHI", "startTime": "Sun - 1:00", "name": "Eagles D/ST", "position": "D/ST"}], "Name": "Matt"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 127.61635199, "Team": "Brian's Beastly Team", "ownerId": "{36C370D4-D94B-4B1C-8C3C-ABB2A5A95DE7}", "roster": [{"points": 0, "projPoints": 16.53010845, "status": "STATUS_SCHEDULED", "proTeamId": 2, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BUF", "startTime": "Thu - 8:15", "name": "James Cook III", "position": "RB"}, {"points": 0, "projPoints": 18.85038735, "status": "STATUS_SCHEDULED", "proTeamId": 6, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DAL", "startTime": "Sun - 4:25", "name": "CeeDee Lamb", "position": "WR"}, {"points": 0, "projPoints": 15.82896101, "status": "STATUS_SCHEDULED", "proTeamId": 18, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NO", "startTime": "Sun - 1:00", "name": "Chris Olave", "position": "WR"}, {"points": 0, "projPoints": 14.66819093, "status": "STATUS_SCHEDULED", "proTeamId": 6, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DAL", "startTime": "Sun - 4:25", "name": "George Pickens", "position": "FLEX"}, {"points": 0, "projPoints": 9.32542797, "status": "STATUS_SCHEDULED", "proTeamId": 30, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "JAX", "startTime": "Sun - 4:05", "name": "Bhayshul Tuten", "position": "RB"}, {"points": 0, "projPoints": 11.39106052, "status": "STATUS_SCHEDULED", "proTeamId": 11, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "IND", "startTime": "Sun - 8:20", "name": "Tyler Warren", "position": "TE"}, {"points": 0, "projPoints": 24.47407123, "status": "STATUS_SCHEDULED", "proTeamId": 6, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DAL", "startTime": "Sun - 4:25", "name": "Dak Prescott", "position": "QB"}, {"points": 0, "projPoints": 9.33259304, "status": "STATUS_SCHEDULED", "proTeamId": 17, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NE", "startTime": "Sun - 1:00", "name": "TreVeyon Henderson", "position": "Bench"}, {"points": 0, "projPoints": 10.60438997, "status": "STATUS_SCHEDULED", "proTeamId": 6, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DAL", "startTime": "Sun - 4:25", "name": "Brandon Aubrey", "position": "K"}, {"points": 0, "projPoints": 20.81585076, "status": "STATUS_SCHEDULED", "proTeamId": 19, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NYG", "startTime": "Mon - 8:15", "name": "Jaxson Dart", "position": "Bench"}, {"points": 0, "projPoints": 2.73986414, "status": "STATUS_SCHEDULED", "proTeamId": 30, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "JAX", "startTime": "Sun - 4:05", "name": "Travis Hunter", "position": "Bench"}, {"points": 0, "projPoints": 9.7402351, "status": "STATUS_SCHEDULED", "proTeamId": 30, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "JAX", "startTime": "Sun - 4:05", "name": "Jakobi Meyers", "position": "Bench"}, {"points": 0, "projPoints": 10.24828395, "status": "STATUS_SCHEDULED", "proTeamId": 2, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BUF", "startTime": "Thu - 8:15", "name": "Khalil Shakir", "position": "Bench"}, {"points": 0, "projPoints": 5.94375456, "status": "STATUS_SCHEDULED", "proTeamId": 23, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PIT", "startTime": "Sun - 1:00", "name": "Steelers D/ST", "position": "D/ST"}], "Name": "Brian Sr"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 130.6908734, "Team": "Dumb Doras", "ownerId": "{110EE426-6B0F-4FB9-B080-39EC67F770A2}", "roster": [{"points": 0, "projPoints": 21.39896015, "status": "STATUS_SCHEDULED", "proTeamId": 25, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SF", "startTime": "Sun - 4:25", "name": "Christian McCaffrey", "position": "RB"}, {"points": 0, "projPoints": 17.84476723, "status": "STATUS_SCHEDULED", "proTeamId": 12, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "KC", "startTime": "Sun - 8:20", "name": "Kenneth Walker III", "position": "RB"}, {"points": 0, "projPoints": 16.21212244, "status": "STATUS_SCHEDULED", "proTeamId": 34, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "HOU", "startTime": "Sun - 1:00", "name": "Nico Collins", "position": "WR"}, {"points": 0, "projPoints": 13.99714533, "status": "STATUS_SCHEDULED", "proTeamId": 21, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PHI", "startTime": "Sun - 1:00", "name": "DeVonta Smith", "position": "WR"}, {"points": 0, "projPoints": 12.44965297, "status": "STATUS_SCHEDULED", "proTeamId": 3, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CHI", "startTime": "Sun - 1:00", "name": "Luther Burden III", "position": "Bench"}, {"points": 0, "projPoints": 22.81437267, "status": "STATUS_SCHEDULED", "proTeamId": 21, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PHI", "startTime": "Sun - 1:00", "name": "Jalen Hurts", "position": "QB"}, {"points": 0, "projPoints": 10.59233124, "status": "STATUS_SCHEDULED", "proTeamId": 9, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "GB", "startTime": "Sun - 1:00", "name": "Tucker Kraft", "position": "Bench"}, {"points": 0, "projPoints": 12.47677074, "status": "STATUS_SCHEDULED", "proTeamId": 9, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "GB", "startTime": "Sun - 1:00", "name": "Christian Watson", "position": "FLEX"}, {"points": 0, "projPoints": 8.46570333, "status": "STATUS_SCHEDULED", "proTeamId": 29, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CAR", "startTime": "Sun - 1:00", "name": "Jonathon Brooks", "position": "Bench"}, {"points": 0, "projPoints": 9.09316031, "status": "STATUS_SCHEDULED", "proTeamId": 14, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAR", "startTime": "Mon - 8:15", "name": "Blake Corum", "position": "Bench"}, {"points": 0, "projPoints": 6.28647309, "status": "STATUS_SCHEDULED", "proTeamId": 34, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "HOU", "startTime": "Sun - 1:00", "name": "Texans D/ST", "position": "D/ST"}, {"points": 0, "projPoints": 9.84023866, "status": "STATUS_SCHEDULED", "proTeamId": 34, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "HOU", "startTime": "Sun - 1:00", "name": "Ka'imi Fairbairn", "position": "K"}, {"points": 0, "projPoints": 9.82002309, "status": "STATUS_SCHEDULED", "proTeamId": 2, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BUF", "startTime": "Thu - 8:15", "name": "Dalton Kincaid", "position": "TE"}, {"points": 0, "projPoints": 9.42655019, "status": "STATUS_SCHEDULED", "proTeamId": 11, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "IND", "startTime": "Sun - 8:20", "name": "Josh Downs", "position": "Bench"}], "Name": "Brian Jr"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 119.31531731, "Team": "Fluffy Bunny Feet", "ownerId": "{2C2C9FFD-CDA3-4381-AC9F-FDCDA3A381C7}", "roster": [{"points": 0, "projPoints": 16.53010845, "status": "STATUS_SCHEDULED", "proTeamId": 2, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BUF", "startTime": "Thu - 8:15", "name": "James Cook III", "position": "RB"}, {"points": 0, "projPoints": 17.14478972, "status": "STATUS_SCHEDULED", "proTeamId": 15, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "MIA", "startTime": "Sun - 4:25", "name": "De'Von Achane", "position": "RB"}, {"points": 0, "projPoints": 15.82896101, "status": "STATUS_SCHEDULED", "proTeamId": 18, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NO", "startTime": "Sun - 1:00", "name": "Chris Olave", "position": "WR"}, {"points": 0, "projPoints": 11.99346832, "status": "STATUS_SCHEDULED", "proTeamId": 5, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CLE", "startTime": "Sun - 1:00", "name": "Quinshon Judkins", "position": "FLEX"}, {"points": 0, "projPoints": 12.10708485, "status": "STATUS_SCHEDULED", "proTeamId": 7, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DEN", "startTime": "Sun - 4:05", "name": "Jaylen Waddle", "position": "WR"}, {"points": 0, "projPoints": 12.643141, "status": "STATUS_SCHEDULED", "proTeamId": 28, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "WSH", "startTime": "Sun - 4:25", "name": "Terry McLaurin", "position": "Bench"}, {"points": 0, "projPoints": 22.9584483, "status": "STATUS_SCHEDULED", "proTeamId": 3, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CHI", "startTime": "Sun - 1:00", "name": "Caleb Williams", "position": "QB"}, {"points": 0, "projPoints": 10.48776526, "status": "STATUS_SCHEDULED", "proTeamId": 25, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SF", "startTime": "Sun - 4:25", "name": "George Kittle", "position": "Bench"}, {"points": 0, "projPoints": 11.39069372, "status": "STATUS_SCHEDULED", "proTeamId": 23, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PIT", "startTime": "Sun - 1:00", "name": "Jaylen Warren", "position": "Bench"}, {"points": 0, "projPoints": 21.7146918, "status": "STATUS_SCHEDULED", "proTeamId": 12, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "KC", "startTime": "Sun - 8:20", "name": "Patrick Mahomes", "position": "Bench"}, {"points": 0, "projPoints": 7.20182165, "status": "STATUS_SCHEDULED", "proTeamId": 21, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PHI", "startTime": "Sun - 1:00", "name": "Eagles D/ST", "position": "D/ST"}, {"points": 0, "projPoints": 8.53607379, "status": "STATUS_SCHEDULED", "proTeamId": 8, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DET", "startTime": "Thu - 8:15", "name": "Jake Bates", "position": "K"}, {"points": 0, "projPoints": 8.91531027, "status": "STATUS_SCHEDULED", "proTeamId": 15, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "MIA", "startTime": "Sun - 4:25", "name": "Caleb Douglas", "position": "Bench"}, {"points": 0, "projPoints": 7.01456122, "status": "STATUS_SCHEDULED", "proTeamId": 7, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DEN", "startTime": "Sun - 4:05", "name": "Evan Engram", "position": "TE"}], "Name": "John"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 130.36534468, "Team": "Trate's Football Team", "ownerId": "{57685D79-5D3D-49FE-A85D-795D3DD9FEF0}", "roster": [{"points": 0, "projPoints": 18.27469808, "status": "STATUS_SCHEDULED", "proTeamId": 11, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "IND", "startTime": "Sun - 8:20", "name": "Jonathan Taylor", "position": "RB"}, {"points": 0, "projPoints": 17.07303456, "status": "STATUS_SCHEDULED", "proTeamId": 33, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BAL", "startTime": "Sun - 1:00", "name": "Derrick Henry", "position": "RB"}, {"points": 0, "projPoints": 15.07287987, "status": "STATUS_SCHEDULED", "proTeamId": 12, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "KC", "startTime": "Sun - 8:20", "name": "Rashee Rice", "position": "WR"}, {"points": 0, "projPoints": 15.19689667, "status": "STATUS_SCHEDULED", "proTeamId": 33, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BAL", "startTime": "Sun - 1:00", "name": "Zay Flowers", "position": "WR"}, {"points": 0, "projPoints": 13.65552744, "status": "STATUS_SCHEDULED", "proTeamId": 14, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAR", "startTime": "Mon - 8:15", "name": "Davante Adams", "position": "Bench"}, {"points": 0, "projPoints": 21.16314335, "status": "STATUS_SCHEDULED", "proTeamId": 17, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NE", "startTime": "Sun - 1:00", "name": "Drake Maye", "position": "QB"}, {"points": 0, "projPoints": 12.94906226, "status": "STATUS_SCHEDULED", "proTeamId": 17, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NE", "startTime": "Sun - 1:00", "name": "Rhamondre Stevenson", "position": "Bench"}, {"points": 0, "projPoints": 11.22887897, "status": "STATUS_SCHEDULED", "proTeamId": 8, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DET", "startTime": "Thu - 8:15", "name": "Sam LaPorta", "position": "TE"}, {"points": 0, "projPoints": 11.92124135, "status": "STATUS_SCHEDULED", "proTeamId": 7, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DEN", "startTime": "Sun - 4:05", "name": "Courtland Sutton", "position": "Bench"}, {"points": 0, "projPoints": 14.49762501, "status": "STATUS_SCHEDULED", "proTeamId": 29, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CAR", "startTime": "Sun - 1:00", "name": "Chuba Hubbard", "position": "FLEX"}, {"points": 0, "projPoints": 10.83199557, "status": "STATUS_SCHEDULED", "proTeamId": 9, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "GB", "startTime": "Sun - 1:00", "name": "Matthew Golden", "position": "Bench"}, {"points": 0, "projPoints": 9.84094238, "status": "STATUS_SCHEDULED", "proTeamId": 24, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAC", "startTime": "Sun - 4:05", "name": "Cameron Dicker", "position": "K"}, {"points": 0, "projPoints": 20.64511567, "status": "STATUS_SCHEDULED", "proTeamId": 8, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DET", "startTime": "Thu - 8:15", "name": "Jared Goff", "position": "Bench"}, {"points": 0, "projPoints": 8.01724579, "status": "STATUS_SCHEDULED", "proTeamId": 27, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "TB", "startTime": "Sun - 1:00", "name": "Buccaneers D/ST", "position": "D/ST"}], "Name": "Trate"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 129.97913469000002, "Team": "Patrick", "ownerId": "{9EABDE4A-6764-40A2-ABDE-4A676450A221}", "roster": [{"points": 0, "projPoints": 18.96345632, "status": "STATUS_SCHEDULED", "proTeamId": 4, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CIN", "startTime": "Sun - 1:00", "name": "Ja'Marr Chase", "position": "WR"}, {"points": 0, "projPoints": 17.67549052, "status": "STATUS_SCHEDULED", "proTeamId": 21, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PHI", "startTime": "Sun - 1:00", "name": "Saquon Barkley", "position": "RB"}, {"points": 0, "projPoints": 14.39937316, "status": "STATUS_SCHEDULED", "proTeamId": 22, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "ARI", "startTime": "Sun - 4:25", "name": "Trey McBride", "position": "TE"}, {"points": 0, "projPoints": 15.73464576, "status": "STATUS_SCHEDULED", "proTeamId": 20, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NYJ", "startTime": "Sun - 1:00", "name": "Breece Hall", "position": "RB"}, {"points": 0, "projPoints": 11.42369905, "status": "STATUS_SCHEDULED", "proTeamId": 3, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CHI", "startTime": "Sun - 1:00", "name": "Colston Loveland", "position": "FLEX"}, {"points": 0, "projPoints": 12.30898112, "status": "STATUS_SCHEDULED", "proTeamId": 8, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DET", "startTime": "Thu - 8:15", "name": "Jameson Williams", "position": "WR"}, {"points": 0, "projPoints": 24.47407123, "status": "STATUS_SCHEDULED", "proTeamId": 6, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DAL", "startTime": "Sun - 4:25", "name": "Dak Prescott", "position": "QB"}, {"points": 0, "projPoints": 9.33259304, "status": "STATUS_SCHEDULED", "proTeamId": 17, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NE", "startTime": "Sun - 1:00", "name": "TreVeyon Henderson", "position": "IR"}, {"points": 0, "projPoints": 12.15243702, "status": "STATUS_SCHEDULED", "proTeamId": 30, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "JAX", "startTime": "Sun - 4:05", "name": "Parker Washington", "position": "Bench"}, {"points": 0, "projPoints": 9.48606726, "status": "STATUS_SCHEDULED", "proTeamId": 10, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "TEN", "startTime": "Sun - 1:00", "name": "Wan'Dale Robinson", "position": "Bench"}, {"points": 0, "projPoints": 9.70970589, "status": "STATUS_SCHEDULED", "proTeamId": 30, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "JAX", "startTime": "Sun - 4:05", "name": "Brian Thomas Jr.", "position": "Bench"}, {"points": 0, "projPoints": 5.94375456, "status": "STATUS_SCHEDULED", "proTeamId": 23, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PIT", "startTime": "Sun - 1:00", "name": "Steelers D/ST", "position": "D/ST"}, {"points": 0, "projPoints": 9.05566297, "status": "STATUS_SCHEDULED", "proTeamId": 33, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BAL", "startTime": "Sun - 1:00", "name": "Tyler Loop", "position": "K"}, {"points": 0, "projPoints": 20.1133951, "status": "STATUS_SCHEDULED", "proTeamId": 34, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "HOU", "startTime": "Sun - 1:00", "name": "C.J. Stroud", "position": "Bench"}, {"points": 0, "projPoints": 10.18363019, "status": "STATUS_SCHEDULED", "proTeamId": 28, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "WSH", "startTime": "Sun - 4:25", "name": "Jacory Croskey-Merritt", "position": "Bench"}], "Name": "Patrick"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 129.63319887999998, "Team": "JDMs fricken terrifying team", "ownerId": "{75AEC037-FEBA-4282-B8FD-8968D37AB06B}", "roster": [{"points": 0, "projPoints": 18.4576599, "status": "STATUS_SCHEDULED", "proTeamId": 26, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SEA", "startTime": "Sun - 4:25", "name": "Jaxon Smith-Njigba", "position": "WR"}, {"points": 0, "projPoints": 18.85038735, "status": "STATUS_SCHEDULED", "proTeamId": 6, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DAL", "startTime": "Sun - 4:25", "name": "CeeDee Lamb", "position": "WR"}, {"points": 0, "projPoints": 14.40730529, "status": "STATUS_SCHEDULED", "proTeamId": 13, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LV", "startTime": "Sun - 4:05", "name": "Brock Bowers", "position": "Bench"}, {"points": 0, "projPoints": 25.9310435, "status": "STATUS_SCHEDULED", "proTeamId": 2, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BUF", "startTime": "Thu - 8:15", "name": "Josh Allen", "position": "QB"}, {"points": 0, "projPoints": 13.42322918, "status": "STATUS_SCHEDULED", "proTeamId": 3, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CHI", "startTime": "Sun - 1:00", "name": "D'Andre Swift", "position": "RB"}, {"points": 0, "projPoints": 14.9115869, "status": "STATUS_SCHEDULED", "proTeamId": 27, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "TB", "startTime": "Sun - 1:00", "name": "Bucky Irving", "position": "RB"}, {"points": 0, "projPoints": 12.27530359, "status": "STATUS_SCHEDULED", "proTeamId": 3, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CHI", "startTime": "Sun - 1:00", "name": "Rome Odunze", "position": "FLEX"}, {"points": 0, "projPoints": 23.20429481, "status": "STATUS_SCHEDULED", "proTeamId": 24, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAC", "startTime": "Sun - 4:05", "name": "Justin Herbert", "position": "Bench"}, {"points": 0, "projPoints": 9.25679991, "status": "STATUS_SCHEDULED", "proTeamId": 27, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "TB", "startTime": "Sun - 1:00", "name": "Kenny Gainwell", "position": "Bench"}, {"points": 0, "projPoints": 5.88244746, "status": "STATUS_SCHEDULED", "proTeamId": 14, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAR", "startTime": "Mon - 8:15", "name": "Rams D/ST", "position": "D/ST"}, {"points": 0, "projPoints": 24.93251645, "status": "STATUS_SCHEDULED", "proTeamId": 25, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SF", "startTime": "Sun - 4:25", "name": "Brock Purdy", "position": "Bench"}, {"points": 0, "projPoints": 9.872267, "status": "STATUS_SCHEDULED", "proTeamId": 3, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CHI", "startTime": "Sun - 1:00", "name": "Kyle Monangai", "position": "Bench"}, {"points": 0, "projPoints": 9.0637093, "status": "STATUS_SCHEDULED", "proTeamId": 12, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "KC", "startTime": "Sun - 8:20", "name": "Harrison Butker", "position": "K"}, {"points": 0, "projPoints": 10.8378317, "status": "STATUS_SCHEDULED", "proTeamId": 21, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PHI", "startTime": "Sun - 1:00", "name": "Dallas Goedert", "position": "TE"}], "Name": "Jackson"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 127.46903295000001, "Team": "Major Eing Stars", "ownerId": "{59565568-0CFC-4DFD-8499-4238E679CD6C}", "roster": [{"points": 0, "projPoints": 15.41101728, "status": "STATUS_SCHEDULED", "proTeamId": 4, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CIN", "startTime": "Sun - 1:00", "name": "Chase Brown", "position": "RB"}, {"points": 0, "projPoints": 18.30819947, "status": "STATUS_SCHEDULED", "proTeamId": 16, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "MIN", "startTime": "Sun - 1:00", "name": "Justin Jefferson", "position": "WR"}, {"points": 0, "projPoints": 14.85979068, "status": "STATUS_SCHEDULED", "proTeamId": 19, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NYG", "startTime": "Mon - 8:15", "name": "Malik Nabers", "position": "Bench"}, {"points": 0, "projPoints": 15.79732949, "status": "STATUS_SCHEDULED", "proTeamId": 20, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NYJ", "startTime": "Sun - 1:00", "name": "Garrett Wilson", "position": "WR"}, {"points": 0, "projPoints": 13.25080243, "status": "STATUS_SCHEDULED", "proTeamId": 26, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SEA", "startTime": "Sun - 4:25", "name": "Jadarian Price", "position": "Bench"}, {"points": 0, "projPoints": 25.01772177, "status": "STATUS_SCHEDULED", "proTeamId": 33, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BAL", "startTime": "Sun - 1:00", "name": "Lamar Jackson", "position": "QB"}, {"points": 0, "projPoints": 14.02801538, "status": "STATUS_SCHEDULED", "proTeamId": 34, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "HOU", "startTime": "Sun - 1:00", "name": "David Montgomery", "position": "RB"}, {"points": 0, "projPoints": 10.22934238, "status": "STATUS_SCHEDULED", "proTeamId": 33, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BAL", "startTime": "Sun - 1:00", "name": "Mark Andrews", "position": "TE"}, {"points": 0, "projPoints": 10.60438997, "status": "STATUS_SCHEDULED", "proTeamId": 6, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DAL", "startTime": "Sun - 4:25", "name": "Brandon Aubrey", "position": "K"}, {"points": 0, "projPoints": 10.4500354, "status": "STATUS_SCHEDULED", "proTeamId": 28, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "WSH", "startTime": "Sun - 4:25", "name": "Stefon Diggs", "position": "FLEX"}, {"points": 0, "projPoints": 7.62298181, "status": "STATUS_SCHEDULED", "proTeamId": 26, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SEA", "startTime": "Sun - 4:25", "name": "Seahawks D/ST", "position": "D/ST"}, {"points": 0, "projPoints": 22.00316955, "status": "STATUS_SCHEDULED", "proTeamId": 7, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DEN", "startTime": "Sun - 4:05", "name": "Bo Nix", "position": "Bench"}, {"points": 0, "projPoints": 9.38923299, "status": "STATUS_SCHEDULED", "proTeamId": 17, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NE", "startTime": "Sun - 1:00", "name": "Hunter Henry", "position": "Bench"}, {"points": 0, "projPoints": 6.78513484, "status": "STATUS_SCHEDULED", "proTeamId": 24, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAC", "startTime": "Sun - 4:05", "name": "Chargers D/ST", "position": "Bench"}], "Name": "Dennis"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 118.30191511, "Team": "My name is Jeffff", "ownerId": "{F98A212C-11B8-4354-8A21-2C11B8E35492}", "roster": [{"points": 0, "projPoints": 22.24366367, "status": "STATUS_SCHEDULED", "proTeamId": 1, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "ATL", "startTime": "Sun - 1:00", "name": "Bijan Robinson", "position": "RB"}, {"points": 0, "projPoints": 14.66819093, "status": "STATUS_SCHEDULED", "proTeamId": 6, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DAL", "startTime": "Sun - 4:25", "name": "George Pickens", "position": "WR"}, {"points": 0, "projPoints": 0.0, "status": "STATUS_SCHEDULED", "proTeamId": 17, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NE", "startTime": "Sun - 1:00", "name": "A.J. Brown", "position": "IR"}, {"points": 0, "projPoints": 13.78151781, "status": "STATUS_SCHEDULED", "proTeamId": 27, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "TB", "startTime": "Sun - 1:00", "name": "Emeka Egbuka", "position": "FLEX"}, {"points": 0, "projPoints": 19.87779682, "status": "STATUS_SCHEDULED", "proTeamId": 4, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CIN", "startTime": "Sun - 1:00", "name": "Joe Burrow", "position": "QB"}, {"points": 0, "projPoints": 9.32542797, "status": "STATUS_SCHEDULED", "proTeamId": 30, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "JAX", "startTime": "Sun - 4:05", "name": "Bhayshul Tuten", "position": "RB"}, {"points": 0, "projPoints": 11.24533249, "status": "STATUS_SCHEDULED", "proTeamId": 1, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "ATL", "startTime": "Sun - 1:00", "name": "Kyle Pitts Sr.", "position": "TE"}, {"points": 0, "projPoints": 12.96455601, "status": "STATUS_SCHEDULED", "proTeamId": 25, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SF", "startTime": "Sun - 4:25", "name": "Mike Evans", "position": "WR"}, {"points": 0, "projPoints": 11.18291347, "status": "STATUS_SCHEDULED", "proTeamId": 23, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PIT", "startTime": "Sun - 1:00", "name": "DK Metcalf", "position": "Bench"}, {"points": 0, "projPoints": 11.05018908, "status": "STATUS_SCHEDULED", "proTeamId": 11, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "IND", "startTime": "Sun - 8:20", "name": "Alec Pierce", "position": "Bench"}, {"points": 0, "projPoints": 18.41057995, "status": "STATUS_SCHEDULED", "proTeamId": 30, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "JAX", "startTime": "Sun - 4:05", "name": "Trevor Lawrence", "position": "Bench"}, {"points": 0, "projPoints": 11.58840088, "status": "STATUS_SCHEDULED", "proTeamId": 7, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DEN", "startTime": "Sun - 4:05", "name": "J.K. Dobbins", "position": "Bench"}, {"points": 0, "projPoints": 9.91750268, "status": "STATUS_SCHEDULED", "proTeamId": 25, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SF", "startTime": "Sun - 4:25", "name": "Eddy Pineiro", "position": "K"}, {"points": 0, "projPoints": 4.27792673, "status": "STATUS_SCHEDULED", "proTeamId": 30, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "JAX", "startTime": "Sun - 4:05", "name": "Jaguars D/ST", "position": "D/ST"}, {"points": 0, "projPoints": 10.07733203, "status": "STATUS_SCHEDULED", "proTeamId": 16, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "MIN", "startTime": "Sun - 1:00", "name": "T.J. Hockenson", "position": "Bench"}], "Name": "Colin"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 122.47211954000001, "Team": "Daejon Love ", "ownerId": "{0F87DB98-AAD6-4018-8A99-4CE4EE5F71C6}", "roster": [{"points": 0, "projPoints": 20.35046076, "status": "STATUS_SCHEDULED", "proTeamId": 8, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DET", "startTime": "Thu - 8:15", "name": "Amon-Ra St. Brown", "position": "WR"}, {"points": 0, "projPoints": 15.88387339, "status": "STATUS_SCHEDULED", "proTeamId": 24, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAC", "startTime": "Sun - 4:05", "name": "Omarion Hampton", "position": "RB"}, {"points": 0, "projPoints": 14.15741313, "status": "STATUS_SCHEDULED", "proTeamId": 14, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAR", "startTime": "Mon - 8:15", "name": "Kyren Williams", "position": "RB"}, {"points": 0, "projPoints": 12.24543498, "status": "STATUS_SCHEDULED", "proTeamId": 18, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NO", "startTime": "Sun - 1:00", "name": "Travis Etienne Jr.", "position": "FLEX"}, {"points": 0, "projPoints": 11.39106052, "status": "STATUS_SCHEDULED", "proTeamId": 11, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "IND", "startTime": "Sun - 8:20", "name": "Tyler Warren", "position": "Bench"}, {"points": 0, "projPoints": 12.47179398, "status": "STATUS_SCHEDULED", "proTeamId": 2, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BUF", "startTime": "Thu - 8:15", "name": "DJ Moore", "position": "WR"}, {"points": 0, "projPoints": 9.26371517, "status": "STATUS_SCHEDULED", "proTeamId": 22, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "ARI", "startTime": "Sun - 4:25", "name": "Marvin Harrison Jr.", "position": "Bench"}, {"points": 0, "projPoints": 20.81585076, "status": "STATUS_SCHEDULED", "proTeamId": 19, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NYG", "startTime": "Mon - 8:15", "name": "Jaxson Dart", "position": "QB"}, {"points": 0, "projPoints": 11.1597947, "status": "STATUS_SCHEDULED", "proTeamId": 9, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "GB", "startTime": "Sun - 1:00", "name": "MarShawn Lloyd", "position": "Bench"}, {"points": 0, "projPoints": 0.0, "status": "STATUS_SCHEDULED", "proTeamId": 9, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "GB", "startTime": "Sun - 1:00", "name": "Josh Jacobs", "position": "Bench"}, {"points": 0, "projPoints": 6.75087722, "status": "STATUS_SCHEDULED", "proTeamId": 33, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "BAL", "startTime": "Sun - 1:00", "name": "Ravens D/ST", "position": "D/ST"}, {"points": 0, "projPoints": 8.16443879, "status": "STATUS_SCHEDULED", "proTeamId": 30, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "JAX", "startTime": "Sun - 4:05", "name": "Cam Little", "position": "K"}, {"points": 0, "projPoints": 11.63197653, "status": "STATUS_SCHEDULED", "proTeamId": 19, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NYG", "startTime": "Mon - 8:15", "name": "Isaiah Likely", "position": "TE"}, {"points": 0, "projPoints": 12.0056203, "status": "STATUS_SCHEDULED", "proTeamId": 25, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SF", "startTime": "Sun - 4:25", "name": "Deebo Samuel Sr.", "position": "Bench"}], "Name": "Jack Em"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 127.12222820000001, "Team": "I\u2019m Upright", "ownerId": "{6159E9BE-3D3C-4237-A788-BEDB7AB31128}", "roster": [{"points": 0, "projPoints": 21.21268207, "status": "STATUS_SCHEDULED", "proTeamId": 14, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAR", "startTime": "Mon - 8:15", "name": "Puka Nacua", "position": "WR"}, {"points": 0, "projPoints": 12.85451947, "status": "STATUS_SCHEDULED", "proTeamId": 22, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "ARI", "startTime": "Sun - 4:25", "name": "Jeremiyah Love", "position": "FLEX"}, {"points": 0, "projPoints": 16.67020225, "status": "STATUS_SCHEDULED", "proTeamId": 6, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DAL", "startTime": "Sun - 4:25", "name": "Javonte Williams", "position": "RB"}, {"points": 0, "projPoints": 14.4696465, "status": "STATUS_SCHEDULED", "proTeamId": 24, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAC", "startTime": "Sun - 4:05", "name": "Ladd McConkey", "position": "WR"}, {"points": 0, "projPoints": 12.7717011, "status": "STATUS_SCHEDULED", "proTeamId": 19, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NYG", "startTime": "Mon - 8:15", "name": "Cam Skattebo", "position": "RB"}, {"points": 0, "projPoints": 11.39802903, "status": "STATUS_SCHEDULED", "proTeamId": 10, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "TEN", "startTime": "Sun - 1:00", "name": "Carnell Tate", "position": "Bench"}, {"points": 0, "projPoints": 22.59359122, "status": "STATUS_SCHEDULED", "proTeamId": 14, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAR", "startTime": "Mon - 8:15", "name": "Matthew Stafford", "position": "QB"}, {"points": 0, "projPoints": 9.90913643, "status": "STATUS_SCHEDULED", "proTeamId": 22, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "ARI", "startTime": "Sun - 4:25", "name": "Michael Wilson", "position": "Bench"}, {"points": 0, "projPoints": 10.57357095, "status": "STATUS_SCHEDULED", "proTeamId": 12, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "KC", "startTime": "Sun - 8:20", "name": "Travis Kelce", "position": "TE"}, {"points": 0, "projPoints": 10.0842561, "status": "STATUS_SCHEDULED", "proTeamId": 23, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PIT", "startTime": "Sun - 1:00", "name": "Rico Dowdle", "position": "Bench"}, {"points": 0, "projPoints": 11.55832851, "status": "STATUS_SCHEDULED", "proTeamId": 16, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "MIN", "startTime": "Sun - 1:00", "name": "Aaron Jones Sr.", "position": "Bench"}, {"points": 0, "projPoints": 9.4104527, "status": "STATUS_SCHEDULED", "proTeamId": 26, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "SEA", "startTime": "Sun - 4:25", "name": "Jason Myers", "position": "K"}, {"points": 0, "projPoints": 6.56586194, "status": "STATUS_SCHEDULED", "proTeamId": 17, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "NE", "startTime": "Sun - 1:00", "name": "Patriots D/ST", "position": "D/ST"}, {"points": 0, "projPoints": 12.0347137, "status": "STATUS_SCHEDULED", "proTeamId": 29, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CAR", "startTime": "Sun - 1:00", "name": "Jalen Coker", "position": "Bench"}], "Name": "Tyler"}, {"totalPoints": 0, "donePlay": 0, "inPlay": 0, "leftToPlay": 9, "projPoints": 131.49073234000002, "Team": "CBPE", "ownerId": "{C051FCB7-075A-4FC6-8F62-E802758E1F92}", "roster": [{"points": 0, "projPoints": 24.10545788, "status": "STATUS_SCHEDULED", "proTeamId": 8, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DET", "startTime": "Thu - 8:15", "name": "Jahmyr Gibbs", "position": "RB"}, {"points": 0, "projPoints": 17.62007627, "status": "STATUS_SCHEDULED", "proTeamId": 13, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LV", "startTime": "Sun - 4:05", "name": "Ashton Jeanty", "position": "RB"}, {"points": 0, "projPoints": 15.49592942, "status": "STATUS_SCHEDULED", "proTeamId": 1, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "ATL", "startTime": "Sun - 1:00", "name": "Drake London", "position": "WR"}, {"points": 0, "projPoints": 13.72931793, "status": "STATUS_SCHEDULED", "proTeamId": 29, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CAR", "startTime": "Sun - 1:00", "name": "Tetairoa McMillan", "position": "WR"}, {"points": 0, "projPoints": 12.29450609, "status": "STATUS_SCHEDULED", "proTeamId": 4, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CIN", "startTime": "Sun - 1:00", "name": "Tee Higgins", "position": "FLEX"}, {"points": 0, "projPoints": 22.32328936, "status": "STATUS_SCHEDULED", "proTeamId": 28, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "WSH", "startTime": "Sun - 4:25", "name": "Jayden Daniels", "position": "QB"}, {"points": 0, "projPoints": 10.10349049, "status": "STATUS_SCHEDULED", "proTeamId": 5, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "CLE", "startTime": "Sun - 1:00", "name": "Harold Fannin Jr.", "position": "TE"}, {"points": 0, "projPoints": 11.53277341, "status": "STATUS_SCHEDULED", "proTeamId": 23, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "PIT", "startTime": "Sun - 1:00", "name": "Michael Pittman Jr.", "position": "Bench"}, {"points": 0, "projPoints": 11.12968947, "status": "STATUS_SCHEDULED", "proTeamId": 10, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "TEN", "startTime": "Sun - 1:00", "name": "Tony Pollard", "position": "Bench"}, {"points": 0, "projPoints": 2.73986414, "status": "STATUS_SCHEDULED", "proTeamId": 30, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "JAX", "startTime": "Sun - 4:05", "name": "Travis Hunter", "position": "Bench"}, {"points": 0, "projPoints": 9.7402351, "status": "STATUS_SCHEDULED", "proTeamId": 30, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "JAX", "startTime": "Sun - 4:05", "name": "Jakobi Meyers", "position": "Bench"}, {"points": 0, "projPoints": 9.40778061, "status": "STATUS_SCHEDULED", "proTeamId": 14, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "LAR", "startTime": "Mon - 8:15", "name": "Harrison Mevis", "position": "K"}, {"points": 0, "projPoints": 6.41088429, "status": "STATUS_SCHEDULED", "proTeamId": 7, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "DEN", "startTime": "Sun - 4:05", "name": "Broncos D/ST", "position": "D/ST"}, {"points": 0, "projPoints": 9.99924742, "status": "STATUS_SCHEDULED", "proTeamId": 27, "isFinal": false, "timeleft": 60, "proTeamAbbrev": "TB", "startTime": "Sun - 1:00", "name": "Chris Godwin Jr.", "position": "Bench"}], "Name": "Jack Jr"}]}
+{
+    "teamStats": [
+        {
+            "Name": "Brady",
+            "Team": "brady's Best Team",
+            "Division": "JFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Brian Jr",
+                    "isDivision": "Y",
+                    "For": 140.62,
+                    "Against": 90.72,
+                    "Result": "W"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Jackson",
+                    "isDivision": "Y",
+                    "For": 119.9,
+                    "Against": 118.14,
+                    "Result": "W"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Colin",
+                    "isDivision": "Y",
+                    "For": 132.76,
+                    "Against": 93.36,
+                    "Result": "W"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Matt",
+                    "isDivision": "Y",
+                    "For": 135.7,
+                    "Against": 140.8,
+                    "Result": "L"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Brian Sr",
+                    "isDivision": "Y",
+                    "For": 127.0,
+                    "Against": 161.44,
+                    "Result": "L"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Brian G",
+                    "isDivision": "Y",
+                    "For": 137.74,
+                    "Against": 116.02,
+                    "Result": "W"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "John",
+                    "isDivision": "Y",
+                    "For": 144.56,
+                    "Against": 132.12,
+                    "Result": "W"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Cohen",
+                    "isDivision": "Y",
+                    "For": 105.52,
+                    "Against": 91.38,
+                    "Result": "W"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Michael",
+                    "isDivision": "Y",
+                    "For": 115.3,
+                    "Against": 110.22,
+                    "Result": "W"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Brian Jr",
+                    "isDivision": "Y",
+                    "For": 171.62,
+                    "Against": 127.9,
+                    "Result": "W"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Jackson",
+                    "isDivision": "Y",
+                    "For": 131.52,
+                    "Against": 111.36,
+                    "Result": "W"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Colin",
+                    "isDivision": "Y",
+                    "For": 127.46,
+                    "Against": 112.96,
+                    "Result": "W"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Matt",
+                    "isDivision": "Y",
+                    "For": 121.0,
+                    "Against": 106.94,
+                    "Result": "W"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Brian Sr",
+                    "isDivision": "Y",
+                    "For": 121.44,
+                    "Against": 136.84,
+                    "Result": "L"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "Matt",
+                    "isDivision": "Y",
+                    "For": 145.56,
+                    "Against": 137.06
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "Michael",
+                    "isDivision": "Y",
+                    "For": 114.36,
+                    "Against": 140.9
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 11,
+            "Losses": 3,
+            "TotalFor": 1832.1399999999999,
+            "TotalAgainst": 1650.2,
+            "DivWins": 11,
+            "DivLosses": 3,
+            "PointDiff": 181.93999999999983,
+            "wPercentage": 0.7857142857142857,
+            "wDivPercentage": 0.7857142857142857
+        },
+        {
+            "Name": "Brian G",
+            "Team": "Philly Fanatics",
+            "Division": "JFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "John",
+                    "isDivision": "Y",
+                    "For": 116.38,
+                    "Against": 125.98,
+                    "Result": "L"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Cohen",
+                    "isDivision": "Y",
+                    "For": 148.44,
+                    "Against": 118.9,
+                    "Result": "W"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Michael",
+                    "isDivision": "Y",
+                    "For": 94.7,
+                    "Against": 192.32,
+                    "Result": "L"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Brian Jr",
+                    "isDivision": "Y",
+                    "For": 156.1,
+                    "Against": 109.52,
+                    "Result": "W"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Jackson",
+                    "isDivision": "Y",
+                    "For": 144.4,
+                    "Against": 108.38,
+                    "Result": "W"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Brady",
+                    "isDivision": "Y",
+                    "For": 116.02,
+                    "Against": 137.74,
+                    "Result": "L"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Matt",
+                    "isDivision": "Y",
+                    "For": 148.24,
+                    "Against": 121.84,
+                    "Result": "W"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Brian Sr",
+                    "isDivision": "Y",
+                    "For": 119.76,
+                    "Against": 123.78,
+                    "Result": "L"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Colin",
+                    "isDivision": "Y",
+                    "For": 140.6,
+                    "Against": 99.92,
+                    "Result": "W"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "John",
+                    "isDivision": "Y",
+                    "For": 126.62,
+                    "Against": 120.7,
+                    "Result": "W"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Cohen",
+                    "isDivision": "Y",
+                    "For": 89.1,
+                    "Against": 74.14,
+                    "Result": "W"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Michael",
+                    "isDivision": "Y",
+                    "For": 111.16,
+                    "Against": 127.42,
+                    "Result": "L"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Brian Jr",
+                    "isDivision": "Y",
+                    "For": 124.8,
+                    "Against": 132.14,
+                    "Result": "L"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Jackson",
+                    "isDivision": "Y",
+                    "For": 131.3,
+                    "Against": 104.26,
+                    "Result": "W"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "Michael",
+                    "isDivision": "Y",
+                    "For": 145.0,
+                    "Against": 154.02
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 115.9,
+                    "Against": 0
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 8,
+            "Losses": 6,
+            "TotalFor": 1767.6199999999997,
+            "TotalAgainst": 1697.0400000000002,
+            "DivWins": 8,
+            "DivLosses": 6,
+            "PointDiff": 70.57999999999947,
+            "wPercentage": 0.5714285714285714,
+            "wDivPercentage": 0.5714285714285714
+        },
+        {
+            "Name": "Brian Jr",
+            "Team": "Dumb Doras",
+            "Division": "JFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Brady",
+                    "isDivision": "Y",
+                    "For": 90.72,
+                    "Against": 140.62,
+                    "Result": "L"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Matt",
+                    "isDivision": "Y",
+                    "For": 111.88,
+                    "Against": 87.08,
+                    "Result": "W"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Brian Sr",
+                    "isDivision": "Y",
+                    "For": 85.94,
+                    "Against": 139.22,
+                    "Result": "L"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Brian G",
+                    "isDivision": "Y",
+                    "For": 109.52,
+                    "Against": 156.1,
+                    "Result": "L"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "John",
+                    "isDivision": "Y",
+                    "For": 103.84,
+                    "Against": 94.22,
+                    "Result": "W"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Cohen",
+                    "isDivision": "Y",
+                    "For": 102.06,
+                    "Against": 110.18,
+                    "Result": "L"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Michael",
+                    "isDivision": "Y",
+                    "For": 126.2,
+                    "Against": 147.38,
+                    "Result": "L"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Colin",
+                    "isDivision": "Y",
+                    "For": 172.58,
+                    "Against": 100.02,
+                    "Result": "W"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Jackson",
+                    "isDivision": "Y",
+                    "For": 130.3,
+                    "Against": 115.42,
+                    "Result": "W"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Brady",
+                    "isDivision": "Y",
+                    "For": 127.9,
+                    "Against": 171.62,
+                    "Result": "L"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Matt",
+                    "isDivision": "Y",
+                    "For": 95.14,
+                    "Against": 115.14,
+                    "Result": "L"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Brian Sr",
+                    "isDivision": "Y",
+                    "For": 165.32,
+                    "Against": 126.52,
+                    "Result": "W"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Brian G",
+                    "isDivision": "Y",
+                    "For": 132.14,
+                    "Against": 124.8,
+                    "Result": "W"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "John",
+                    "isDivision": "Y",
+                    "For": 177.38,
+                    "Against": 102.76,
+                    "Result": "W"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 121.78,
+                    "Against": 0
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 128.98,
+                    "Against": 0
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 7,
+            "Losses": 7,
+            "TotalFor": 1730.9200000000005,
+            "TotalAgainst": 1731.0800000000002,
+            "DivWins": 7,
+            "DivLosses": 7,
+            "PointDiff": -0.1599999999996271,
+            "wPercentage": 0.5,
+            "wDivPercentage": 0.5
+        },
+        {
+            "Name": "Brian Sr",
+            "Team": "Brian's Brilliant Team",
+            "Division": "JFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Cohen",
+                    "isDivision": "Y",
+                    "For": 138.96,
+                    "Against": 89.54,
+                    "Result": "W"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Michael",
+                    "isDivision": "Y",
+                    "For": 152.4,
+                    "Against": 153.22,
+                    "Result": "L"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Brian Jr",
+                    "isDivision": "Y",
+                    "For": 139.22,
+                    "Against": 85.94,
+                    "Result": "W"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Jackson",
+                    "isDivision": "Y",
+                    "For": 108.08,
+                    "Against": 135.48,
+                    "Result": "L"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Brady",
+                    "isDivision": "Y",
+                    "For": 161.44,
+                    "Against": 127.0,
+                    "Result": "W"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Matt",
+                    "isDivision": "Y",
+                    "For": 59.74,
+                    "Against": 143.38,
+                    "Result": "L"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Colin",
+                    "isDivision": "Y",
+                    "For": 107.18,
+                    "Against": 79.34,
+                    "Result": "W"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Brian G",
+                    "isDivision": "Y",
+                    "For": 123.78,
+                    "Against": 119.76,
+                    "Result": "W"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "John",
+                    "isDivision": "Y",
+                    "For": 188.06,
+                    "Against": 131.16,
+                    "Result": "W"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Cohen",
+                    "isDivision": "Y",
+                    "For": 92.54,
+                    "Against": 77.0,
+                    "Result": "W"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Michael",
+                    "isDivision": "Y",
+                    "For": 97.7,
+                    "Against": 154.68,
+                    "Result": "L"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Brian Jr",
+                    "isDivision": "Y",
+                    "For": 126.52,
+                    "Against": 165.32,
+                    "Result": "L"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Jackson",
+                    "isDivision": "Y",
+                    "For": 109.42,
+                    "Against": 118.56,
+                    "Result": "L"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Brady",
+                    "isDivision": "Y",
+                    "For": 136.84,
+                    "Against": 121.44,
+                    "Result": "W"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 101.32,
+                    "Against": 0
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 129.38,
+                    "Against": 0
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 8,
+            "Losses": 6,
+            "TotalFor": 1741.88,
+            "TotalAgainst": 1701.82,
+            "DivWins": 8,
+            "DivLosses": 6,
+            "PointDiff": 40.06000000000017,
+            "wPercentage": 0.5714285714285714,
+            "wDivPercentage": 0.5714285714285714
+        },
+        {
+            "Name": "Colin",
+            "Team": "Brick'd Up",
+            "Division": "JFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Jackson",
+                    "isDivision": "Y",
+                    "For": 141.72,
+                    "Against": 74.52,
+                    "Result": "W"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "John",
+                    "isDivision": "Y",
+                    "For": 108.4,
+                    "Against": 109.6,
+                    "Result": "L"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Brady",
+                    "isDivision": "Y",
+                    "For": 93.36,
+                    "Against": 132.76,
+                    "Result": "L"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Cohen",
+                    "isDivision": "Y",
+                    "For": 111.42,
+                    "Against": 137.44,
+                    "Result": "L"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Matt",
+                    "isDivision": "Y",
+                    "For": 126.74,
+                    "Against": 138.42,
+                    "Result": "L"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Michael",
+                    "isDivision": "Y",
+                    "For": 118.34,
+                    "Against": 130.92,
+                    "Result": "L"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Brian Sr",
+                    "isDivision": "Y",
+                    "For": 79.34,
+                    "Against": 107.18,
+                    "Result": "L"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Brian Jr",
+                    "isDivision": "Y",
+                    "For": 100.02,
+                    "Against": 172.58,
+                    "Result": "L"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Brian G",
+                    "isDivision": "Y",
+                    "For": 99.92,
+                    "Against": 140.6,
+                    "Result": "L"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Jackson",
+                    "isDivision": "Y",
+                    "For": 108.82,
+                    "Against": 82.74,
+                    "Result": "W"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "John",
+                    "isDivision": "Y",
+                    "For": 107.46,
+                    "Against": 132.92,
+                    "Result": "L"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Brady",
+                    "isDivision": "Y",
+                    "For": 112.96,
+                    "Against": 127.46,
+                    "Result": "L"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Cohen",
+                    "isDivision": "Y",
+                    "For": 74.92,
+                    "Against": 108.28,
+                    "Result": "L"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Matt",
+                    "isDivision": "Y",
+                    "For": 120.56,
+                    "Against": 136.7,
+                    "Result": "L"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 89.34,
+                    "Against": 0
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 107.8,
+                    "Against": 0
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 2,
+            "Losses": 12,
+            "TotalFor": 1503.98,
+            "TotalAgainst": 1732.1200000000001,
+            "DivWins": 2,
+            "DivLosses": 12,
+            "PointDiff": -228.1400000000001,
+            "wPercentage": 0.14285714285714285,
+            "wDivPercentage": 0.14285714285714285
+        },
+        {
+            "Name": "Cohen",
+            "Team": "Cohen's Not To Tough Team",
+            "Division": "JFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Brian Sr",
+                    "isDivision": "Y",
+                    "For": 89.54,
+                    "Against": 138.96,
+                    "Result": "L"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Brian G",
+                    "isDivision": "Y",
+                    "For": 118.9,
+                    "Against": 148.44,
+                    "Result": "L"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "John",
+                    "isDivision": "Y",
+                    "For": 105.92,
+                    "Against": 129.72,
+                    "Result": "L"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Colin",
+                    "isDivision": "Y",
+                    "For": 137.44,
+                    "Against": 111.42,
+                    "Result": "W"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Michael",
+                    "isDivision": "Y",
+                    "For": 93.08,
+                    "Against": 170.42,
+                    "Result": "L"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Brian Jr",
+                    "isDivision": "Y",
+                    "For": 110.18,
+                    "Against": 102.06,
+                    "Result": "W"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Jackson",
+                    "isDivision": "Y",
+                    "For": 107.72,
+                    "Against": 119.16,
+                    "Result": "L"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Brady",
+                    "isDivision": "Y",
+                    "For": 91.38,
+                    "Against": 105.52,
+                    "Result": "L"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Matt",
+                    "isDivision": "Y",
+                    "For": 114.36,
+                    "Against": 81.1,
+                    "Result": "W"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Brian Sr",
+                    "isDivision": "Y",
+                    "For": 77.0,
+                    "Against": 92.54,
+                    "Result": "L"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Brian G",
+                    "isDivision": "Y",
+                    "For": 74.14,
+                    "Against": 89.1,
+                    "Result": "L"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "John",
+                    "isDivision": "Y",
+                    "For": 107.26,
+                    "Against": 135.96,
+                    "Result": "L"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Colin",
+                    "isDivision": "Y",
+                    "For": 108.28,
+                    "Against": 74.92,
+                    "Result": "W"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Michael",
+                    "isDivision": "Y",
+                    "For": 40.6,
+                    "Against": 141.14,
+                    "Result": "L"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 87.7,
+                    "Against": 0
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 88.7,
+                    "Against": 0
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 4,
+            "Losses": 10,
+            "TotalFor": 1375.8,
+            "TotalAgainst": 1640.46,
+            "DivWins": 4,
+            "DivLosses": 10,
+            "PointDiff": -264.6600000000001,
+            "wPercentage": 0.2857142857142857,
+            "wDivPercentage": 0.2857142857142857
+        },
+        {
+            "Name": "Dan",
+            "Team": "2nd Newest Outlaw",
+            "Division": "MFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Dennis",
+                    "isDivision": "Y",
+                    "For": 131.96,
+                    "Against": 132.62,
+                    "Result": "L"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Jack Em",
+                    "isDivision": "Y",
+                    "For": 105.02,
+                    "Against": 133.9,
+                    "Result": "L"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Kyle",
+                    "isDivision": "Y",
+                    "For": 135.12,
+                    "Against": 115.56,
+                    "Result": "W"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Tyler",
+                    "isDivision": "Y",
+                    "For": 123.66,
+                    "Against": 108.8,
+                    "Result": "W"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Jack Jr",
+                    "isDivision": "Y",
+                    "For": 147.24,
+                    "Against": 115.7,
+                    "Result": "W"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Sean",
+                    "isDivision": "Y",
+                    "For": 111.9,
+                    "Against": 131.16,
+                    "Result": "L"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Scott",
+                    "isDivision": "Y",
+                    "For": 128.26,
+                    "Against": 124.88,
+                    "Result": "W"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Peyton",
+                    "isDivision": "Y",
+                    "For": 116.68,
+                    "Against": 112.52,
+                    "Result": "W"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Trate",
+                    "isDivision": "Y",
+                    "For": 160.02,
+                    "Against": 101.5,
+                    "Result": "W"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Dennis",
+                    "isDivision": "Y",
+                    "For": 128.24,
+                    "Against": 140.1,
+                    "Result": "L"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Jack Em",
+                    "isDivision": "Y",
+                    "For": 153.08,
+                    "Against": 150.94,
+                    "Result": "W"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Kyle",
+                    "isDivision": "Y",
+                    "For": 141.02,
+                    "Against": 128.38,
+                    "Result": "W"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Tyler",
+                    "isDivision": "Y",
+                    "For": 116.42,
+                    "Against": 107.8,
+                    "Result": "W"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Jack Jr",
+                    "isDivision": "Y",
+                    "For": 138.74,
+                    "Against": 111.24,
+                    "Result": "W"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "Kyle",
+                    "isDivision": "Y",
+                    "For": 128.42,
+                    "Against": 122.86
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "Scott",
+                    "isDivision": "Y",
+                    "For": 128.3,
+                    "Against": 142.88
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 10,
+            "Losses": 4,
+            "TotalFor": 1837.36,
+            "TotalAgainst": 1715.1,
+            "DivWins": 10,
+            "DivLosses": 4,
+            "PointDiff": 122.25999999999999,
+            "wPercentage": 0.7142857142857143,
+            "wDivPercentage": 0.7142857142857143
+        },
+        {
+            "Name": "Dennis",
+            "Team": "Major F***ing Star",
+            "Division": "MFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Dan",
+                    "isDivision": "Y",
+                    "For": 132.62,
+                    "Against": 131.96,
+                    "Result": "W"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Jack Jr",
+                    "isDivision": "Y",
+                    "For": 105.6,
+                    "Against": 110.6,
+                    "Result": "L"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Sean",
+                    "isDivision": "Y",
+                    "For": 111.04,
+                    "Against": 139.92,
+                    "Result": "L"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Scott",
+                    "isDivision": "Y",
+                    "For": 156.9,
+                    "Against": 150.58,
+                    "Result": "W"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Peyton",
+                    "isDivision": "Y",
+                    "For": 138.24,
+                    "Against": 150.98,
+                    "Result": "L"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Trate",
+                    "isDivision": "Y",
+                    "For": 135.86,
+                    "Against": 128.16,
+                    "Result": "W"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Tyler",
+                    "isDivision": "Y",
+                    "For": 93.94,
+                    "Against": 98.24,
+                    "Result": "L"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Jack Em",
+                    "isDivision": "Y",
+                    "For": 99.2,
+                    "Against": 87.48,
+                    "Result": "W"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Kyle",
+                    "isDivision": "Y",
+                    "For": 128.32,
+                    "Against": 160.8,
+                    "Result": "L"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Dan",
+                    "isDivision": "Y",
+                    "For": 140.1,
+                    "Against": 128.24,
+                    "Result": "W"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Jack Jr",
+                    "isDivision": "Y",
+                    "For": 95.8,
+                    "Against": 116.48,
+                    "Result": "L"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Sean",
+                    "isDivision": "Y",
+                    "For": 99.92,
+                    "Against": 94.62,
+                    "Result": "W"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Scott",
+                    "isDivision": "Y",
+                    "For": 104.12,
+                    "Against": 121.14,
+                    "Result": "L"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Peyton",
+                    "isDivision": "Y",
+                    "For": 133.04,
+                    "Against": 123.14,
+                    "Result": "W"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 103.62,
+                    "Against": 0
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 99.98,
+                    "Against": 0
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 7,
+            "Losses": 7,
+            "TotalFor": 1674.6999999999998,
+            "TotalAgainst": 1742.3400000000001,
+            "DivWins": 7,
+            "DivLosses": 7,
+            "PointDiff": -67.64000000000033,
+            "wPercentage": 0.5,
+            "wDivPercentage": 0.5
+        },
+        {
+            "Name": "Jack Em",
+            "Team": "Jack Emmett",
+            "Division": "MFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Kyle",
+                    "isDivision": "Y",
+                    "For": 98.68,
+                    "Against": 127.12,
+                    "Result": "L"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Dan",
+                    "isDivision": "Y",
+                    "For": 133.9,
+                    "Against": 105.02,
+                    "Result": "W"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Jack Jr",
+                    "isDivision": "Y",
+                    "For": 115.52,
+                    "Against": 123.86,
+                    "Result": "L"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Sean",
+                    "isDivision": "Y",
+                    "For": 131.36,
+                    "Against": 128.04,
+                    "Result": "W"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Scott",
+                    "isDivision": "Y",
+                    "For": 131.66,
+                    "Against": 139.62,
+                    "Result": "L"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Peyton",
+                    "isDivision": "Y",
+                    "For": 106.74,
+                    "Against": 81.26,
+                    "Result": "W"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Trate",
+                    "isDivision": "Y",
+                    "For": 164.48,
+                    "Against": 113.7,
+                    "Result": "W"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Dennis",
+                    "isDivision": "Y",
+                    "For": 87.48,
+                    "Against": 99.2,
+                    "Result": "L"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Tyler",
+                    "isDivision": "Y",
+                    "For": 106.66,
+                    "Against": 131.1,
+                    "Result": "L"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Kyle",
+                    "isDivision": "Y",
+                    "For": 109.1,
+                    "Against": 94.72,
+                    "Result": "W"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Dan",
+                    "isDivision": "Y",
+                    "For": 150.94,
+                    "Against": 153.08,
+                    "Result": "L"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Jack Jr",
+                    "isDivision": "Y",
+                    "For": 132.96,
+                    "Against": 120.68,
+                    "Result": "W"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Sean",
+                    "isDivision": "Y",
+                    "For": 124.08,
+                    "Against": 98.84,
+                    "Result": "W"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Scott",
+                    "isDivision": "Y",
+                    "For": 126.06,
+                    "Against": 111.7,
+                    "Result": "W"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 119.8,
+                    "Against": 0
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 118.0,
+                    "Against": 0
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 8,
+            "Losses": 6,
+            "TotalFor": 1719.62,
+            "TotalAgainst": 1627.94,
+            "DivWins": 8,
+            "DivLosses": 6,
+            "PointDiff": 91.67999999999984,
+            "wPercentage": 0.5714285714285714,
+            "wDivPercentage": 0.5714285714285714
+        },
+        {
+            "Name": "Jack Jr",
+            "Team": "Team Dragonfly",
+            "Division": "MFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Trate",
+                    "isDivision": "Y",
+                    "For": 129.42,
+                    "Against": 87.12,
+                    "Result": "W"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Dennis",
+                    "isDivision": "Y",
+                    "For": 110.6,
+                    "Against": 105.6,
+                    "Result": "W"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Jack Em",
+                    "isDivision": "Y",
+                    "For": 123.86,
+                    "Against": 115.52,
+                    "Result": "W"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Kyle",
+                    "isDivision": "Y",
+                    "For": 140.7,
+                    "Against": 129.0,
+                    "Result": "W"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Dan",
+                    "isDivision": "Y",
+                    "For": 115.7,
+                    "Against": 147.24,
+                    "Result": "L"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Tyler",
+                    "isDivision": "Y",
+                    "For": 90.42,
+                    "Against": 106.42,
+                    "Result": "L"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Sean",
+                    "isDivision": "Y",
+                    "For": 102.84,
+                    "Against": 171.06,
+                    "Result": "L"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Scott",
+                    "isDivision": "Y",
+                    "For": 97.5,
+                    "Against": 104.48,
+                    "Result": "L"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Peyton",
+                    "isDivision": "Y",
+                    "For": 112.64,
+                    "Against": 108.1,
+                    "Result": "W"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Trate",
+                    "isDivision": "Y",
+                    "For": 113.42,
+                    "Against": 124.6,
+                    "Result": "L"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Dennis",
+                    "isDivision": "Y",
+                    "For": 116.48,
+                    "Against": 95.8,
+                    "Result": "W"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Jack Em",
+                    "isDivision": "Y",
+                    "For": 120.68,
+                    "Against": 132.96,
+                    "Result": "L"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Kyle",
+                    "isDivision": "Y",
+                    "For": 72.24,
+                    "Against": 175.24,
+                    "Result": "L"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Dan",
+                    "isDivision": "Y",
+                    "For": 111.24,
+                    "Against": 138.74,
+                    "Result": "L"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 131.76,
+                    "Against": 0
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 101.22,
+                    "Against": 0
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 6,
+            "Losses": 8,
+            "TotalFor": 1557.74,
+            "TotalAgainst": 1741.8799999999999,
+            "DivWins": 6,
+            "DivLosses": 8,
+            "PointDiff": -184.13999999999987,
+            "wPercentage": 0.42857142857142855,
+            "wDivPercentage": 0.42857142857142855
+        },
+        {
+            "Name": "Jackson",
+            "Team": "Jackson's Scary Team",
+            "Division": "JFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Colin",
+                    "isDivision": "Y",
+                    "For": 74.52,
+                    "Against": 141.72,
+                    "Result": "L"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Brady",
+                    "isDivision": "Y",
+                    "For": 118.14,
+                    "Against": 119.9,
+                    "Result": "L"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Matt",
+                    "isDivision": "Y",
+                    "For": 100.02,
+                    "Against": 124.56,
+                    "Result": "L"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Brian Sr",
+                    "isDivision": "Y",
+                    "For": 135.48,
+                    "Against": 108.08,
+                    "Result": "W"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Brian G",
+                    "isDivision": "Y",
+                    "For": 108.38,
+                    "Against": 144.4,
+                    "Result": "L"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "John",
+                    "isDivision": "Y",
+                    "For": 120.16,
+                    "Against": 165.44,
+                    "Result": "L"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Cohen",
+                    "isDivision": "Y",
+                    "For": 119.16,
+                    "Against": 107.72,
+                    "Result": "W"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Michael",
+                    "isDivision": "Y",
+                    "For": 125.3,
+                    "Against": 142.32,
+                    "Result": "L"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Brian Jr",
+                    "isDivision": "Y",
+                    "For": 115.42,
+                    "Against": 130.3,
+                    "Result": "L"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Colin",
+                    "isDivision": "Y",
+                    "For": 82.74,
+                    "Against": 108.82,
+                    "Result": "L"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Brady",
+                    "isDivision": "Y",
+                    "For": 111.36,
+                    "Against": 131.52,
+                    "Result": "L"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Matt",
+                    "isDivision": "Y",
+                    "For": 78.06,
+                    "Against": 127.48,
+                    "Result": "L"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Brian Sr",
+                    "isDivision": "Y",
+                    "For": 118.56,
+                    "Against": 109.42,
+                    "Result": "W"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Brian G",
+                    "isDivision": "Y",
+                    "For": 104.26,
+                    "Against": 131.3,
+                    "Result": "L"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 71.64,
+                    "Against": 0
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 110.12,
+                    "Against": 0
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 3,
+            "Losses": 11,
+            "TotalFor": 1511.5599999999995,
+            "TotalAgainst": 1792.9799999999998,
+            "DivWins": 3,
+            "DivLosses": 11,
+            "PointDiff": -281.4200000000003,
+            "wPercentage": 0.21428571428571427,
+            "wDivPercentage": 0.21428571428571427
+        },
+        {
+            "Name": "John",
+            "Team": "Fluffy Bunny Feet",
+            "Division": "JFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Brian G",
+                    "isDivision": "Y",
+                    "For": 125.98,
+                    "Against": 116.38,
+                    "Result": "W"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Colin",
+                    "isDivision": "Y",
+                    "For": 109.6,
+                    "Against": 108.4,
+                    "Result": "W"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Cohen",
+                    "isDivision": "Y",
+                    "For": 129.72,
+                    "Against": 105.92,
+                    "Result": "W"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Michael",
+                    "isDivision": "Y",
+                    "For": 115.62,
+                    "Against": 125.46,
+                    "Result": "L"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Brian Jr",
+                    "isDivision": "Y",
+                    "For": 94.22,
+                    "Against": 103.84,
+                    "Result": "L"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Jackson",
+                    "isDivision": "Y",
+                    "For": 165.44,
+                    "Against": 120.16,
+                    "Result": "W"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Brady",
+                    "isDivision": "Y",
+                    "For": 132.12,
+                    "Against": 144.56,
+                    "Result": "L"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Matt",
+                    "isDivision": "Y",
+                    "For": 60.18,
+                    "Against": 141.06,
+                    "Result": "L"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Brian Sr",
+                    "isDivision": "Y",
+                    "For": 131.16,
+                    "Against": 188.06,
+                    "Result": "L"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Brian G",
+                    "isDivision": "Y",
+                    "For": 120.7,
+                    "Against": 126.62,
+                    "Result": "L"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Colin",
+                    "isDivision": "Y",
+                    "For": 132.92,
+                    "Against": 107.46,
+                    "Result": "W"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Cohen",
+                    "isDivision": "Y",
+                    "For": 135.96,
+                    "Against": 107.26,
+                    "Result": "W"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Michael",
+                    "isDivision": "Y",
+                    "For": 127.64,
+                    "Against": 116.02,
+                    "Result": "W"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Brian Jr",
+                    "isDivision": "Y",
+                    "For": 102.76,
+                    "Against": 177.38,
+                    "Result": "L"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 175.72,
+                    "Against": 0
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 165.06,
+                    "Against": 0
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 7,
+            "Losses": 7,
+            "TotalFor": 1684.0200000000002,
+            "TotalAgainst": 1788.58,
+            "DivWins": 7,
+            "DivLosses": 7,
+            "PointDiff": -104.55999999999972,
+            "wPercentage": 0.5,
+            "wDivPercentage": 0.5
+        },
+        {
+            "Name": "Kyle",
+            "Team": "The BumperKarls",
+            "Division": "MFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Jack Em",
+                    "isDivision": "Y",
+                    "For": 127.12,
+                    "Against": 98.68,
+                    "Result": "W"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Tyler",
+                    "isDivision": "Y",
+                    "For": 135.78,
+                    "Against": 135.04,
+                    "Result": "W"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Dan",
+                    "isDivision": "Y",
+                    "For": 115.56,
+                    "Against": 135.12,
+                    "Result": "L"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Jack Jr",
+                    "isDivision": "Y",
+                    "For": 129.0,
+                    "Against": 140.7,
+                    "Result": "L"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Sean",
+                    "isDivision": "Y",
+                    "For": 125.22,
+                    "Against": 147.88,
+                    "Result": "L"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Scott",
+                    "isDivision": "Y",
+                    "For": 137.68,
+                    "Against": 133.82,
+                    "Result": "W"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Peyton",
+                    "isDivision": "Y",
+                    "For": 145.24,
+                    "Against": 162.46,
+                    "Result": "L"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Trate",
+                    "isDivision": "Y",
+                    "For": 160.66,
+                    "Against": 154.48,
+                    "Result": "W"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Dennis",
+                    "isDivision": "Y",
+                    "For": 160.8,
+                    "Against": 128.32,
+                    "Result": "W"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Jack Em",
+                    "isDivision": "Y",
+                    "For": 94.72,
+                    "Against": 109.1,
+                    "Result": "L"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Tyler",
+                    "isDivision": "Y",
+                    "For": 114.04,
+                    "Against": 87.3,
+                    "Result": "W"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Dan",
+                    "isDivision": "Y",
+                    "For": 128.38,
+                    "Against": 141.02,
+                    "Result": "L"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Jack Jr",
+                    "isDivision": "Y",
+                    "For": 175.24,
+                    "Against": 72.24,
+                    "Result": "W"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Sean",
+                    "isDivision": "Y",
+                    "For": 111.0,
+                    "Against": 99.68,
+                    "Result": "W"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "Dan",
+                    "isDivision": "Y",
+                    "For": 122.86,
+                    "Against": 128.42
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 99.1,
+                    "Against": 0
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 8,
+            "Losses": 6,
+            "TotalFor": 1860.4399999999998,
+            "TotalAgainst": 1745.84,
+            "DivWins": 8,
+            "DivLosses": 6,
+            "PointDiff": 114.59999999999991,
+            "wPercentage": 0.5714285714285714,
+            "wDivPercentage": 0.5714285714285714
+        },
+        {
+            "Name": "Matt",
+            "Team": "Matthew's Magnificent Team",
+            "Division": "JFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Michael",
+                    "isDivision": "Y",
+                    "For": 119.62,
+                    "Against": 111.46,
+                    "Result": "W"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Brian Jr",
+                    "isDivision": "Y",
+                    "For": 87.08,
+                    "Against": 111.88,
+                    "Result": "L"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Jackson",
+                    "isDivision": "Y",
+                    "For": 124.56,
+                    "Against": 100.02,
+                    "Result": "W"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Brady",
+                    "isDivision": "Y",
+                    "For": 140.8,
+                    "Against": 135.7,
+                    "Result": "W"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Colin",
+                    "isDivision": "Y",
+                    "For": 138.42,
+                    "Against": 126.74,
+                    "Result": "W"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Brian Sr",
+                    "isDivision": "Y",
+                    "For": 143.38,
+                    "Against": 59.74,
+                    "Result": "W"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Brian G",
+                    "isDivision": "Y",
+                    "For": 121.84,
+                    "Against": 148.24,
+                    "Result": "L"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "John",
+                    "isDivision": "Y",
+                    "For": 141.06,
+                    "Against": 60.18,
+                    "Result": "W"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Cohen",
+                    "isDivision": "Y",
+                    "For": 81.1,
+                    "Against": 114.36,
+                    "Result": "L"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Michael",
+                    "isDivision": "Y",
+                    "For": 141.32,
+                    "Against": 162.84,
+                    "Result": "L"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Brian Jr",
+                    "isDivision": "Y",
+                    "For": 115.14,
+                    "Against": 95.14,
+                    "Result": "W"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Jackson",
+                    "isDivision": "Y",
+                    "For": 127.48,
+                    "Against": 78.06,
+                    "Result": "W"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Brady",
+                    "isDivision": "Y",
+                    "For": 106.94,
+                    "Against": 121.0,
+                    "Result": "L"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Colin",
+                    "isDivision": "Y",
+                    "For": 136.7,
+                    "Against": 120.56,
+                    "Result": "W"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "Brady",
+                    "isDivision": "Y",
+                    "For": 137.06,
+                    "Against": 145.56
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 74.0,
+                    "Against": 0
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 9,
+            "Losses": 5,
+            "TotalFor": 1725.44,
+            "TotalAgainst": 1545.9199999999998,
+            "DivWins": 9,
+            "DivLosses": 5,
+            "PointDiff": 179.5200000000002,
+            "wPercentage": 0.6428571428571429,
+            "wDivPercentage": 0.6428571428571429
+        },
+        {
+            "Name": "Michael",
+            "Team": "Santa's Coming to Trophy",
+            "Division": "JFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Matt",
+                    "isDivision": "Y",
+                    "For": 111.46,
+                    "Against": 119.62,
+                    "Result": "L"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Brian Sr",
+                    "isDivision": "Y",
+                    "For": 153.22,
+                    "Against": 152.4,
+                    "Result": "W"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Brian G",
+                    "isDivision": "Y",
+                    "For": 192.32,
+                    "Against": 94.7,
+                    "Result": "W"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "John",
+                    "isDivision": "Y",
+                    "For": 125.46,
+                    "Against": 115.62,
+                    "Result": "W"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Cohen",
+                    "isDivision": "Y",
+                    "For": 170.42,
+                    "Against": 93.08,
+                    "Result": "W"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Colin",
+                    "isDivision": "Y",
+                    "For": 130.92,
+                    "Against": 118.34,
+                    "Result": "W"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Brian Jr",
+                    "isDivision": "Y",
+                    "For": 147.38,
+                    "Against": 126.2,
+                    "Result": "W"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Jackson",
+                    "isDivision": "Y",
+                    "For": 142.32,
+                    "Against": 125.3,
+                    "Result": "W"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Brady",
+                    "isDivision": "Y",
+                    "For": 110.22,
+                    "Against": 115.3,
+                    "Result": "L"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Matt",
+                    "isDivision": "Y",
+                    "For": 162.84,
+                    "Against": 141.32,
+                    "Result": "W"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Brian Sr",
+                    "isDivision": "Y",
+                    "For": 154.68,
+                    "Against": 97.7,
+                    "Result": "W"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Brian G",
+                    "isDivision": "Y",
+                    "For": 127.42,
+                    "Against": 111.16,
+                    "Result": "W"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "John",
+                    "isDivision": "Y",
+                    "For": 116.02,
+                    "Against": 127.64,
+                    "Result": "L"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Cohen",
+                    "isDivision": "Y",
+                    "For": 141.14,
+                    "Against": 40.6,
+                    "Result": "W"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "Brian G",
+                    "isDivision": "Y",
+                    "For": 154.02,
+                    "Against": 145.0
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "Brady",
+                    "isDivision": "Y",
+                    "For": 140.9,
+                    "Against": 114.36
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "Scott",
+                    "isDivision": "N",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 11,
+            "Losses": 3,
+            "TotalFor": 1985.8199999999997,
+            "TotalAgainst": 1578.98,
+            "DivWins": 11,
+            "DivLosses": 3,
+            "PointDiff": 406.8399999999997,
+            "wPercentage": 0.7857142857142857,
+            "wDivPercentage": 0.7857142857142857
+        },
+        {
+            "Name": "Peyton",
+            "Team": "Peyton's Perfect Team",
+            "Division": "MFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Sean",
+                    "isDivision": "Y",
+                    "For": 100.08,
+                    "Against": 87.24,
+                    "Result": "W"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Scott",
+                    "isDivision": "Y",
+                    "For": 106.78,
+                    "Against": 130.4,
+                    "Result": "L"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Tyler",
+                    "isDivision": "Y",
+                    "For": 127.12,
+                    "Against": 103.54,
+                    "Result": "W"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Trate",
+                    "isDivision": "Y",
+                    "For": 143.98,
+                    "Against": 98.88,
+                    "Result": "W"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Dennis",
+                    "isDivision": "Y",
+                    "For": 150.98,
+                    "Against": 138.24,
+                    "Result": "W"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Jack Em",
+                    "isDivision": "Y",
+                    "For": 81.26,
+                    "Against": 106.74,
+                    "Result": "L"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Kyle",
+                    "isDivision": "Y",
+                    "For": 162.46,
+                    "Against": 145.24,
+                    "Result": "W"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Dan",
+                    "isDivision": "Y",
+                    "For": 112.52,
+                    "Against": 116.68,
+                    "Result": "L"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Jack Jr",
+                    "isDivision": "Y",
+                    "For": 108.1,
+                    "Against": 112.64,
+                    "Result": "L"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Sean",
+                    "isDivision": "Y",
+                    "For": 140.8,
+                    "Against": 220.88,
+                    "Result": "L"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Scott",
+                    "isDivision": "Y",
+                    "For": 109.52,
+                    "Against": 100.72,
+                    "Result": "W"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Tyler",
+                    "isDivision": "Y",
+                    "For": 166.16,
+                    "Against": 126.46,
+                    "Result": "W"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Trate",
+                    "isDivision": "Y",
+                    "For": 146.9,
+                    "Against": 91.74,
+                    "Result": "W"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Dennis",
+                    "isDivision": "Y",
+                    "For": 123.14,
+                    "Against": 133.04,
+                    "Result": "L"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 105.06,
+                    "Against": 0
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 114.36,
+                    "Against": 0
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 8,
+            "Losses": 6,
+            "TotalFor": 1779.8000000000002,
+            "TotalAgainst": 1712.44,
+            "DivWins": 8,
+            "DivLosses": 6,
+            "PointDiff": 67.36000000000013,
+            "wPercentage": 0.5714285714285714,
+            "wDivPercentage": 0.5714285714285714
+        },
+        {
+            "Name": "Scott",
+            "Team": "Two Time Champs",
+            "Division": "MFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Tyler",
+                    "isDivision": "Y",
+                    "For": 142.06,
+                    "Against": 124.08,
+                    "Result": "W"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Peyton",
+                    "isDivision": "Y",
+                    "For": 130.4,
+                    "Against": 106.78,
+                    "Result": "W"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Trate",
+                    "isDivision": "Y",
+                    "For": 136.32,
+                    "Against": 91.5,
+                    "Result": "W"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Dennis",
+                    "isDivision": "Y",
+                    "For": 150.58,
+                    "Against": 156.9,
+                    "Result": "L"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Jack Em",
+                    "isDivision": "Y",
+                    "For": 139.62,
+                    "Against": 131.66,
+                    "Result": "W"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Kyle",
+                    "isDivision": "Y",
+                    "For": 133.82,
+                    "Against": 137.68,
+                    "Result": "L"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Dan",
+                    "isDivision": "Y",
+                    "For": 124.88,
+                    "Against": 128.26,
+                    "Result": "L"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Jack Jr",
+                    "isDivision": "Y",
+                    "For": 104.48,
+                    "Against": 97.5,
+                    "Result": "W"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Sean",
+                    "isDivision": "Y",
+                    "For": 179.16,
+                    "Against": 89.42,
+                    "Result": "W"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Tyler",
+                    "isDivision": "Y",
+                    "For": 117.04,
+                    "Against": 88.52,
+                    "Result": "W"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Peyton",
+                    "isDivision": "Y",
+                    "For": 100.72,
+                    "Against": 109.52,
+                    "Result": "L"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Trate",
+                    "isDivision": "Y",
+                    "For": 111.12,
+                    "Against": 86.3,
+                    "Result": "W"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Dennis",
+                    "isDivision": "Y",
+                    "For": 121.14,
+                    "Against": 104.12,
+                    "Result": "W"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Jack Em",
+                    "isDivision": "Y",
+                    "For": 111.7,
+                    "Against": 126.06,
+                    "Result": "L"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "Sean",
+                    "isDivision": "Y",
+                    "For": 194.1,
+                    "Against": 140.04
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "Dan",
+                    "isDivision": "Y",
+                    "For": 142.88,
+                    "Against": 128.3
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "Michael",
+                    "isDivision": "N",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 9,
+            "Losses": 5,
+            "TotalFor": 1803.04,
+            "TotalAgainst": 1578.2999999999997,
+            "DivWins": 9,
+            "DivLosses": 5,
+            "PointDiff": 224.74000000000024,
+            "wPercentage": 0.6428571428571429,
+            "wDivPercentage": 0.6428571428571429
+        },
+        {
+            "Name": "Sean",
+            "Team": "I Did It Illegally",
+            "Division": "MFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Peyton",
+                    "isDivision": "Y",
+                    "For": 87.24,
+                    "Against": 100.08,
+                    "Result": "L"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Trate",
+                    "isDivision": "Y",
+                    "For": 193.14,
+                    "Against": 96.54,
+                    "Result": "W"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Dennis",
+                    "isDivision": "Y",
+                    "For": 139.92,
+                    "Against": 111.04,
+                    "Result": "W"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Jack Em",
+                    "isDivision": "Y",
+                    "For": 128.04,
+                    "Against": 131.36,
+                    "Result": "L"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Kyle",
+                    "isDivision": "Y",
+                    "For": 147.88,
+                    "Against": 125.22,
+                    "Result": "W"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Dan",
+                    "isDivision": "Y",
+                    "For": 131.16,
+                    "Against": 111.9,
+                    "Result": "W"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Jack Jr",
+                    "isDivision": "Y",
+                    "For": 171.06,
+                    "Against": 102.84,
+                    "Result": "W"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Tyler",
+                    "isDivision": "Y",
+                    "For": 151.88,
+                    "Against": 116.46,
+                    "Result": "W"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Scott",
+                    "isDivision": "Y",
+                    "For": 89.42,
+                    "Against": 179.16,
+                    "Result": "L"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Peyton",
+                    "isDivision": "Y",
+                    "For": 220.88,
+                    "Against": 140.8,
+                    "Result": "W"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Trate",
+                    "isDivision": "Y",
+                    "For": 147.7,
+                    "Against": 109.94,
+                    "Result": "W"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Dennis",
+                    "isDivision": "Y",
+                    "For": 94.62,
+                    "Against": 99.92,
+                    "Result": "L"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Jack Em",
+                    "isDivision": "Y",
+                    "For": 98.84,
+                    "Against": 124.08,
+                    "Result": "L"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Kyle",
+                    "isDivision": "Y",
+                    "For": 99.68,
+                    "Against": 111.0,
+                    "Result": "L"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "Scott",
+                    "isDivision": "Y",
+                    "For": 140.04,
+                    "Against": 194.1
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 132.38,
+                    "Against": 0
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 8,
+            "Losses": 6,
+            "TotalFor": 1901.46,
+            "TotalAgainst": 1660.3400000000001,
+            "DivWins": 8,
+            "DivLosses": 6,
+            "PointDiff": 241.1199999999999,
+            "wPercentage": 0.5714285714285714,
+            "wDivPercentage": 0.5714285714285714
+        },
+        {
+            "Name": "Trate",
+            "Team": "Trate's Football Team",
+            "Division": "MFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Jack Jr",
+                    "isDivision": "Y",
+                    "For": 87.12,
+                    "Against": 129.42,
+                    "Result": "L"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Sean",
+                    "isDivision": "Y",
+                    "For": 96.54,
+                    "Against": 193.14,
+                    "Result": "L"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Scott",
+                    "isDivision": "Y",
+                    "For": 91.5,
+                    "Against": 136.32,
+                    "Result": "L"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Peyton",
+                    "isDivision": "Y",
+                    "For": 98.88,
+                    "Against": 143.98,
+                    "Result": "L"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Tyler",
+                    "isDivision": "Y",
+                    "For": 111.34,
+                    "Against": 104.2,
+                    "Result": "W"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Dennis",
+                    "isDivision": "Y",
+                    "For": 128.16,
+                    "Against": 135.86,
+                    "Result": "L"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Jack Em",
+                    "isDivision": "Y",
+                    "For": 113.7,
+                    "Against": 164.48,
+                    "Result": "L"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Kyle",
+                    "isDivision": "Y",
+                    "For": 154.48,
+                    "Against": 160.66,
+                    "Result": "L"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Dan",
+                    "isDivision": "Y",
+                    "For": 101.5,
+                    "Against": 160.02,
+                    "Result": "L"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Jack Jr",
+                    "isDivision": "Y",
+                    "For": 124.6,
+                    "Against": 113.42,
+                    "Result": "W"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Sean",
+                    "isDivision": "Y",
+                    "For": 109.94,
+                    "Against": 147.7,
+                    "Result": "L"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Scott",
+                    "isDivision": "Y",
+                    "For": 86.3,
+                    "Against": 111.12,
+                    "Result": "L"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Peyton",
+                    "isDivision": "Y",
+                    "For": 91.74,
+                    "Against": 146.9,
+                    "Result": "L"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Tyler",
+                    "isDivision": "Y",
+                    "For": 103.06,
+                    "Against": 110.4,
+                    "Result": "L"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 89.4,
+                    "Against": 0
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 156.76,
+                    "Against": 0
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 2,
+            "Losses": 12,
+            "TotalFor": 1498.86,
+            "TotalAgainst": 1957.6200000000003,
+            "DivWins": 2,
+            "DivLosses": 12,
+            "PointDiff": -458.76000000000045,
+            "wPercentage": 0.14285714285714285,
+            "wDivPercentage": 0.14285714285714285
+        },
+        {
+            "Name": "Tyler",
+            "Team": "I\u2019m Upright",
+            "Division": "MFC",
+            "Scores": [
+                {
+                    "Week": 1,
+                    "Opponent": "Scott",
+                    "isDivision": "Y",
+                    "For": 124.08,
+                    "Against": 142.06,
+                    "Result": "L"
+                },
+                {
+                    "Week": 2,
+                    "Opponent": "Kyle",
+                    "isDivision": "Y",
+                    "For": 135.04,
+                    "Against": 135.78,
+                    "Result": "L"
+                },
+                {
+                    "Week": 3,
+                    "Opponent": "Peyton",
+                    "isDivision": "Y",
+                    "For": 103.54,
+                    "Against": 127.12,
+                    "Result": "L"
+                },
+                {
+                    "Week": 4,
+                    "Opponent": "Dan",
+                    "isDivision": "Y",
+                    "For": 108.8,
+                    "Against": 123.66,
+                    "Result": "L"
+                },
+                {
+                    "Week": 5,
+                    "Opponent": "Trate",
+                    "isDivision": "Y",
+                    "For": 104.2,
+                    "Against": 111.34,
+                    "Result": "L"
+                },
+                {
+                    "Week": 6,
+                    "Opponent": "Jack Jr",
+                    "isDivision": "Y",
+                    "For": 106.42,
+                    "Against": 90.42,
+                    "Result": "W"
+                },
+                {
+                    "Week": 7,
+                    "Opponent": "Dennis",
+                    "isDivision": "Y",
+                    "For": 98.24,
+                    "Against": 93.94,
+                    "Result": "W"
+                },
+                {
+                    "Week": 8,
+                    "Opponent": "Sean",
+                    "isDivision": "Y",
+                    "For": 116.46,
+                    "Against": 151.88,
+                    "Result": "L"
+                },
+                {
+                    "Week": 9,
+                    "Opponent": "Jack Em",
+                    "isDivision": "Y",
+                    "For": 131.1,
+                    "Against": 106.66,
+                    "Result": "W"
+                },
+                {
+                    "Week": 10,
+                    "Opponent": "Scott",
+                    "isDivision": "Y",
+                    "For": 88.52,
+                    "Against": 117.04,
+                    "Result": "L"
+                },
+                {
+                    "Week": 11,
+                    "Opponent": "Kyle",
+                    "isDivision": "Y",
+                    "For": 87.3,
+                    "Against": 114.04,
+                    "Result": "L"
+                },
+                {
+                    "Week": 12,
+                    "Opponent": "Peyton",
+                    "isDivision": "Y",
+                    "For": 126.46,
+                    "Against": 166.16,
+                    "Result": "L"
+                },
+                {
+                    "Week": 13,
+                    "Opponent": "Dan",
+                    "isDivision": "Y",
+                    "For": 107.8,
+                    "Against": 116.42,
+                    "Result": "L"
+                },
+                {
+                    "Week": 14,
+                    "Opponent": "Trate",
+                    "isDivision": "Y",
+                    "For": 110.4,
+                    "Against": 103.06,
+                    "Result": "W"
+                },
+                {
+                    "Week": 15,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 121.0,
+                    "Against": 0
+                },
+                {
+                    "Week": 16,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 133.4,
+                    "Against": 0
+                },
+                {
+                    "Week": 17,
+                    "Opponent": "",
+                    "isDivision": "",
+                    "For": 0,
+                    "Against": 0
+                }
+            ],
+            "Wins": 4,
+            "Losses": 10,
+            "TotalFor": 1548.3600000000001,
+            "TotalAgainst": 1699.58,
+            "DivWins": 4,
+            "DivLosses": 10,
+            "PointDiff": -151.2199999999998,
+            "wPercentage": 0.2857142857142857,
+            "wDivPercentage": 0.2857142857142857
+        }
+    ]
+}
